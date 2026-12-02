@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"inverse-surface":"#263143","secondary-container":"#6df5e1","outline-variant":"#bdc9c6","error-container":"#ffdad6","inverse-primary":"#80d5cb","background":"#f9f9ff","surface-variant":"#d8e3fb","on-surface-variant":"#3e4947","surface-dim":"#cfdaf2","tertiary-fixed":"#bdece2","surface-container":"#e7eeff","secondary":"#006b5f","surface-container-highest":"#d8e3fb","on-error":"#ffffff","tertiary-fixed-dim":"#a2d0c6","primary-fixed":"#9cf2e8","primary-fixed-dim":"#80d5cb","on-secondary":"#ffffff","on-primary-container":"#a3faef","on-primary":"#ffffff","primary-container":"#0f766e","secondary-fixed-dim":"#4fdbc8","surface-container-high":"#dee8ff","surface":"#f9f9ff","outline":"#6e7977","on-error-container":"#93000a","on-tertiary-container":"#c5f3ea","surface-container-low":"#f0f3ff","on-tertiary-fixed-variant":"#224e47","surface-container-lowest":"#ffffff","on-tertiary-fixed":"#00201c","on-surface":"#111c2d","on-secondary-container":"#006f64","surface-tint":"#006a63","tertiary-container":"#467169","inverse-on-surface":"#ecf1ff","on-primary-fixed":"#00201d","on-secondary-fixed":"#00201c","on-tertiary":"#ffffff","surface-bright":"#f9f9ff","primary":"#005c55","on-secondary-fixed-variant":"#005048","tertiary":"#2d5951","secondary-fixed":"#71f8e4","on-background":"#111c2d","on-primary-fixed-variant":"#00504a","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","space-xs":"0.25rem","margin":"2rem","gutter-sm":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-2xl":"3rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"headline-sm":["Inter"],"body-sm":["Inter"],"headline-xl":["Inter"],"headline-lg-mobile":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"label-sm":["Inter"],"metric-display":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"headline-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"600"}],"metric-display":["32px",{"lineHeight":"38px","fontWeight":"700"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant/30 z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm border-b border-outline-variant/20"><img alt="SISVANKids Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAMOloefOuuI2i4aq0ohqM9SHoisAbfzrLD2Ot5zf0duE6OoBO6gEGXXQStPf2QGFT4lzBq9Q7ipsFTYKZ4qWH4B2Ar-eQntdK721PsrIbWmJ50RggVD1kw3PaBpU0NRTMZfNHt4zIH0fRCTgZNqhJRBA2cJi83nXa_ZieI8bZeCd_8mbTDGasoRIrnHxTbFHpuJXHCAwHlXcgRWNvZAvJsbQ87OrT1waMvdjysdQLl9g"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">SISVANKids</span><span class="font-label-sm text-label-sm text-outline">Triagem &amp; Vulnerabilidade</span></div></div><div class="px-space-md py-space-sm"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider px-space-xs">Menu Principal</span></div><nav class="flex flex-col gap-1 px-space-sm" data-active-classes="bg-secondary-container text-on-secondary-container font-label-lg font-bold rounded-lg shadow-sm"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="dashboard" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-lg text-label-lg">Dashboard</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="criancas" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">child_care</span><span class="font-label-lg text-label-lg">Crianças</span></div><span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-space-xs py-0.5 rounded-full">324</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="triagens" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">vital_signs</span><span class="font-label-lg text-label-lg">Triagens</span></div><span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-space-xs py-0.5 rounded-full font-semibold">12 pend.</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="acompanhamentos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">monitoring</span><span class="font-label-lg text-label-lg">Acompanhamentos</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="relatorios" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">bar_chart</span><span class="font-label-lg text-label-lg">Relatórios &amp; Análises</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="perfil" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">person</span><span class="font-label-lg text-label-lg">Meu Perfil</span></div></a></nav></div><div class="p-space-sm border-t border-outline-variant/20 bg-surface-container-lowest"><div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low mb-space-xs"><div class="flex items-center gap-space-sm overflow-hidden"><div class="relative flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4qPsD73Z3WttlhDImCC1SvwXIcaOmBao4fhjTs0JsiYDOlDMrz5NVAACTYz2f7JYZm9bJdvL8GW1Lo9WqHnskZArpFvJkE6HaOQDhRW49f0lcHKFP4_v3DPbCsmB4ZaP8xPfDwzUxGHBAP-ry0dsi3ENdi1ndvxxYRhekFaipwzUxbIQekMXzl0PWbQ93S1LtHa8lpbu3kXdHXqReMHWXG7NOYk_NucJLbmhHwD"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-primary rounded-full border-2 border-surface-container-lowest"></span></div><div class="flex flex-col truncate"><span class="font-label-md text-label-md text-on-surface truncate">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline truncate">UBS Vila Esperança</span></div></div><div class="flex items-center gap-1"><button class="p-1 text-on-surface-variant hover:text-primary rounded transition-colors" title="Configurações" type="button"><span class="material-symbols-outlined text-[18px]">settings</span></button><button class="p-1 text-on-surface-variant hover:text-error rounded transition-colors" title="Sair" type="button"><span class="material-symbols-outlined text-[18px]">logout</span></button></div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant/30 z-40 px-space-gutter flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-space-lg flex-1 max-w-xl"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-10 pl-9 pr-12 rounded-lg bg-surface-container-low border border-outline-variant/40 font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Buscar criança por nome, CPF ou ID... ⌘K" type="text"/><kbd class="absolute right-3 top-1/2 -translate-y-1/2 px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/40">⌘K</kbd></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-low border border-outline-variant/30 text-on-surface"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-outline leading-none">Unidade Ativa</span><span class="font-label-md text-label-md font-semibold text-on-surface leading-tight">UBS Vila Esperança</span></div><span class="material-symbols-outlined text-outline text-[16px] ml-1">expand_more</span></div><div class="h-6 w-[1px] bg-outline-variant/30 hidden md:block"></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4qPsD73Z3WttlhDImCC1SvwXIcaOmBao4fhjTs0JsiYDOlDMrz5NVAACTYz2f7JYZm9bJdvL8GW1Lo9WqHnskZArpFvJkE6HaOQDhRW49f0lcHKFP4_v3DPbCsmB4ZaP8xPfDwzUxGHBAP-ry0dsi3ENdi1ndvxxYRhekFaipwzUxbIQekMXzl0PWbQ93S1LtHa8lpbu3kXdHXqReMHWXG7NOYk_NucJLbmhHwD"/><span class="absolute bottom-0 right-0 w-2 h-2 bg-primary rounded-full border border-surface-container-lowest"></span></div><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md font-semibold text-on-surface">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline">Pediatra / Nutricionista</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full px-space-gutter py-space-lg max-w-7xl mx-auto space-y-space-xl">
+<!-- Top Navigation & Action Header -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-1">
+<nav class="flex items-center gap-space-xs font-label-md text-label-md text-outline">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">child_care</span>
+<span>Crianças</span>
+</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">Novo Cadastro Infantil</span>
+</nav>
+<div class="flex items-baseline gap-space-sm mt-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Cadastrar Nova Criança</h1>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-semibold">Vigilância SISVAN</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        Insira os dados cadastrais da criança e do responsável para início do acompanhamento nutricional, estatural e rastreamento de vulnerabilidade social.
+      </p>
+</div>
+<!-- Quick Action Bar (Top) -->
+<div class="flex items-center gap-space-sm self-start md:self-auto shrink-0">
+<button class="px-space-md py-2 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+<span>Cancelar</span>
+</button>
+<button class="px-space-lg py-2 rounded-lg bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg shadow-sm hover:shadow-md transition-all flex items-center gap-1.5" onclick="submitChildForm()" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Salvar Cadastro</span>
+</button>
+</div>
+</div>
+<!-- Form Workflow Progress Indicator -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md w-full md:w-auto">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-sm text-headline-sm shadow-sm shrink-0">
+        1
+      </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Passo 1 de 2: Ficha Cadastral</span>
+<span class="font-body-sm text-body-sm text-outline">Identificação civil, vínculo territorial e filiação</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm text-body-sm font-label-md text-outline">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>Aptidão para Triagem</span>
+</div>
+<span class="text-surface-variant">•</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span>Passo 2: Antropometria Inicial (Opcional após salvar)</span>
+</div>
+</div>
+</div>
+<form class="space-y-space-xl" id="child-register-form" onsubmit="event.preventDefault(); submitChildForm();">
+<!-- SEÇÃO 1: Identificação e Dados Básicos da Criança -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-sm relative overflow-hidden">
+<!-- Decorative left accent indicator -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary"></div>
+<div class="flex items-center gap-space-sm mb-space-lg">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">1. Identificação e Dados Básicos da Criança</h2>
+<p class="font-body-sm text-body-sm text-outline">Informações de registro civil e identificação unificada do SUS</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Nome Completo -->
+<div class="md:col-span-8 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1" for="child-name">
+            Nome Completo da Criança <span class="text-error font-bold">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">person</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="child-name" name="child-name" placeholder="Ex: Gabriel Henrique de Souza Castro" required="" type="text"/>
+</div>
+</div>
+<!-- Cor / Raça -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="child-race">
+            Cor / Raça autodeclarada <span class="text-error font-bold">*</span>
+</label>
+<div class="relative">
+<select class="w-full h-10 pl-3 pr-8 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface appearance-none focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all cursor-pointer" id="child-race" name="child-race" required="">
+<option disabled="" selected="" value="">Selecione a cor/raça</option>
+<option value="branca">Branca</option>
+<option value="preta">Preta</option>
+<option value="parda">Parda</option>
+<option value="amarela">Amarela</option>
+<option value="indigena">Indígena</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Data de Nascimento -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1" for="birth-date">
+            Data de Nascimento <span class="text-error font-bold">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">calendar_today</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="birth-date" name="birth-date" oninput="calculateDynamicAge(this.value)" required="" type="date"/>
+</div>
+</div>
+<!-- Idade Calculada Automaticamente -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center justify-between">
+<span>Idade Cronológica</span>
+<span class="text-primary font-label-sm text-label-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">calculate</span>
+              Automático
+            </span>
+</label>
+<div class="h-10 px-3 rounded-lg bg-surface-container-low flex items-center text-outline font-body-md text-body-md select-none transition-all" id="age-display">
+<span class="material-symbols-outlined text-[18px] mr-2 text-outline">hourglass_empty</span>
+<span class="text-on-surface-variant font-label-md" id="age-text">Calculada após informar a data</span>
+</div>
+</div>
+<!-- Sexo Biológico -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface">
+            Sexo Biológico <span class="text-error font-bold">*</span>
+</label>
+<div class="grid grid-cols-2 gap-2 h-10">
+<label class="flex items-center justify-center gap-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-all px-2 has-[:checked]:bg-primary-container has-[:checked]:text-on-primary text-on-surface-variant font-label-lg text-label-lg">
+<input class="sr-only" name="biological-sex" required="" type="radio" value="Feminino"/>
+<span class="material-symbols-outlined text-[18px]">female</span>
+<span>Feminino</span>
+</label>
+<label class="flex items-center justify-center gap-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-all px-2 has-[:checked]:bg-primary-container has-[:checked]:text-on-primary text-on-surface-variant font-label-lg text-label-lg">
+<input class="sr-only" name="biological-sex" required="" type="radio" value="Masculino"/>
+<span class="material-symbols-outlined text-[18px]">male</span>
+<span>Masculino</span>
+</label>
+</div>
+</div>
+<!-- Cartão Nacional de Saúde (CNS / SUS) -->
+<div class="md:col-span-6 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center justify-between" for="cns-number">
+<span>Número do Cartão SUS (CNS) <span class="text-error font-bold">*</span></span>
+<span class="font-label-sm text-label-sm text-outline">15 dígitos</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">credit_card</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="cns-number" maxlength="18" name="cns-number" oninput="maskCNS(this)" placeholder="700.0000.0000.0000" required="" type="text"/>
+</div>
+</div>
+<!-- Certidão de Nascimento / CPF -->
+<div class="md:col-span-6 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center justify-between" for="child-doc">
+<span>Certidão de Nascimento ou CPF</span>
+<span class="font-label-sm text-label-sm text-outline">Opcional</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">description</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="child-doc" name="child-doc" placeholder="Ex: Termo nº 123456 ou 000.000.000-00" type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 2: Filiação e Responsável Legal -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-sm relative overflow-hidden">
+<!-- Decorative left accent indicator -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-secondary"></div>
+<div class="flex items-center gap-space-sm mb-space-lg">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">escalator_warning</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">2. Filiação e Responsável Legal</h2>
+<p class="font-body-sm text-body-sm text-outline">Dados de contato e registro socioassistencial da família</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Nome Completo do Responsável -->
+<div class="md:col-span-8 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1" for="guardian-name">
+            Nome Completo da Mãe ou Responsável Legal <span class="text-error font-bold">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">face</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="guardian-name" name="guardian-name" placeholder="Ex: Mariana Rodrigues de Souza" required="" type="text"/>
+</div>
+</div>
+<!-- Grau de Parentesco -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="guardian-relation">
+            Grau de Parentesco <span class="text-error font-bold">*</span>
+</label>
+<div class="relative">
+<select class="w-full h-10 pl-3 pr-8 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface appearance-none focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all cursor-pointer" id="guardian-relation" name="guardian-relation" required="">
+<option selected="" value="Mae">Mãe</option>
+<option value="Pai">Pai</option>
+<option value="Avo">Avó / Avô</option>
+<option value="Tutor">Tutor(a) Legal / Guardião</option>
+<option value="Outro">Outro Familiar</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- CPF do Responsável -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1" for="guardian-cpf">
+            CPF do Responsável <span class="text-error font-bold">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">fingerprint</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="guardian-cpf" maxlength="14" name="guardian-cpf" oninput="maskCPF(this)" placeholder="000.000.000-00" required="" type="text"/>
+</div>
+</div>
+<!-- Telefone / WhatsApp -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center justify-between" for="guardian-phone">
+<span>Telefone / WhatsApp <span class="text-error font-bold">*</span></span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">chat</span>
+              Recados
+            </span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">call</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="guardian-phone" maxlength="15" name="guardian-phone" oninput="maskPhone(this)" placeholder="(11) 98765-4321" required="" type="text"/>
+</div>
+</div>
+<!-- NIS / CadÚnico -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center justify-between" for="guardian-nis">
+<span class="flex items-center gap-1">
+              NIS (CadÚnico)
+              <div class="relative group cursor-help">
+<span class="material-symbols-outlined text-outline text-[15px]">info</span>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-full mb-1 hidden group-hover:block w-48 p-2 rounded bg-inverse-surface text-inverse-on-surface font-body-sm text-body-sm shadow-lg z-10 text-center">
+                  Número de Identificação Social. Importante para cruzamento com Bolsa Família e risco social.
+                </div>
+</div>
+</span>
+<span class="font-label-sm text-label-sm text-outline">11 dígitos</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">numbers</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="guardian-nis" maxlength="14" name="guardian-nis" oninput="maskNIS(this)" placeholder="Ex: 123.45678.90-1" type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 3: Vínculo Territorial e Institucional -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-sm relative overflow-hidden">
+<!-- Decorative left accent indicator -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-tertiary"></div>
+<div class="flex items-center gap-space-sm mb-space-lg">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">share_location</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">3. Vínculo Territorial e Institucional</h2>
+<p class="font-body-sm text-body-sm text-outline">Unidade básica de atendimento, território de cobertura e moradia</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- UBS de Referência -->
+<div class="md:col-span-5 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="ubs-reference">
+            UBS de Referência <span class="text-error font-bold">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary text-[18px]">local_hospital</span>
+<select class="w-full h-10 pl-9 pr-8 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface appearance-none focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all cursor-pointer font-semibold" id="ubs-reference" name="ubs-reference" required="">
+<option selected="" value="ubs-esperanca">UBS Vila Esperança (Unidade Atual)</option>
+<option value="ubs-central">UBS Central Dr. Carlos Chagas</option>
+<option value="ubs-alvorada">UBS Jardim Alvorada</option>
+<option value="ubs-sul">Centro de Saúde Sul Integrado</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Equipe de Saúde da Família (ESF / Microárea) -->
+<div class="md:col-span-3 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-1" for="esf-microarea">
+            ESF / Microárea <span class="text-error font-bold">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">diversity_3</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="esf-microarea" name="esf-microarea" placeholder="Ex: Microárea 04 - Ipê" required="" type="text"/>
+</div>
+</div>
+<!-- Instituição de Ensino / Creche -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center justify-between" for="school-name">
+<span>Creche / Instituição de Ensino</span>
+<span class="font-label-sm text-label-sm text-outline">Opcional</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">school</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="school-name" name="school-name" placeholder="Ex: EMEI Menino Jesus ou 'Não frequenta'" type="text"/>
+</div>
+</div>
+<!-- Divisor Visual para Endereço -->
+<div class="md:col-span-12 pt-2">
+<span class="font-label-md text-label-md text-outline uppercase tracking-wider">Endereço Residencial da Família</span>
+</div>
+<!-- CEP -->
+<div class="md:col-span-3 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center justify-between" for="address-cep">
+<span>CEP <span class="text-error font-bold">*</span></span>
+<span class="font-label-sm text-label-sm text-primary cursor-pointer hover:underline" id="cep-feedback" onclick="simulateCepLookup()">Auto-completar</span>
+</label>
+<div class="relative">
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="address-cep" maxlength="9" name="address-cep" oninput="maskCEP(this)" placeholder="00000-000" required="" type="text"/>
+</div>
+</div>
+<!-- Logradouro -->
+<div class="md:col-span-6 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="address-street">
+            Logradouro (Rua, Av, Travessa) <span class="text-error font-bold">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="address-street" name="address-street" placeholder="Ex: Rua das Gaivotas" required="" type="text"/>
+</div>
+<!-- Número e Complemento -->
+<div class="md:col-span-3 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="address-number">
+            Número &amp; Compl. <span class="text-error font-bold">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="address-number" name="address-number" placeholder="Ex: 142, Bloco B" required="" type="text"/>
+</div>
+<!-- Bairro -->
+<div class="md:col-span-4 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="address-neighborhood">
+            Bairro / Comunidade <span class="text-error font-bold">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="address-neighborhood" name="address-neighborhood" placeholder="Ex: Vila Esperança" required="" type="text"/>
+</div>
+<!-- Município -->
+<div class="md:col-span-5 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="address-city">
+            Município <span class="text-error font-bold">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="address-city" name="address-city" required="" type="text" value="São Paulo"/>
+</div>
+<!-- UF -->
+<div class="md:col-span-3 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="address-uf">
+            Estado (UF) <span class="text-error font-bold">*</span>
+</label>
+<select class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all cursor-pointer" id="address-uf" name="address-uf" required="">
+<option selected="" value="SP">SP - São Paulo</option>
+<option value="RJ">RJ - Rio de Janeiro</option>
+<option value="MG">MG - Minas Gerais</option>
+<option value="BA">BA - Bahia</option>
+<option value="PE">PE - Pernambuco</option>
+<option value="RS">RS - Rio Grande do Sul</option>
+<option value="PR">PR - Paraná</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Card de Proteção de Dados & Conformidade LGPD / SUS -->
+<div class="rounded-xl bg-surface-container-low p-space-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px] shrink-0 mt-0.5">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Conformidade com a LGPD e Prontuário Eletrônico do SUS</span>
+<p class="font-body-sm text-body-sm text-outline">
+            Os dados antropométricos e socioeconômicos coletados destinam-se exclusivamente ao monitoramento nutricional infantojuvenil (SISVAN / Ministério da Saúde). O sigilo médico e cadastral é garantido por lei.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 shrink-0 px-space-sm py-1 rounded bg-surface-container-lowest text-outline font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">lock</span>
+<span>Criptografia Ativa</span>
+</div>
+</div>
+<!-- Rodapé de Ações -->
+<div class="flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-space-md pt-space-xs pb-space-2xl">
+<button class="h-11 px-space-lg rounded-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label-lg text-label-lg shadow-sm transition-all flex items-center justify-center gap-2" onclick="window.history.back()" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Voltar à listagem</span>
+</button>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm">
+<button class="w-full sm:w-auto h-11 px-space-lg rounded-lg bg-secondary-container text-on-secondary-container hover:opacity-95 font-label-lg text-label-lg font-bold shadow-sm transition-all flex items-center justify-center gap-2" onclick="submitAndOpenTriage()" type="button">
+<span class="material-symbols-outlined text-[20px]">vital_signs</span>
+<span>Salvar e Iniciar Triagem</span>
+</button>
+<button class="w-full sm:w-auto h-11 px-space-xl rounded-lg bg-primary text-on-primary hover:opacity-95 font-label-lg text-label-lg font-bold shadow-sm hover:shadow transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[20px]">check</span>
+<span>Salvar Cadastro</span>
+</button>
+</div>
+</div>
+</form>
+<!-- Notification Toast Modal (Hidden by default) -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toast-success">
+<div class="flex items-center gap-space-md bg-inverse-surface text-inverse-on-surface px-space-lg py-space-md rounded-xl shadow-xl">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">done</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold" id="toast-title">Criança cadastrada com sucesso!</span>
+<span class="font-body-sm text-body-sm text-surface-container-highest" id="toast-desc">Dados sincronizados com o SISVAN Municipal.</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Mask Functions
+  function maskCNS(input) {
+    let v = input.value.replace(/\D/g, '');
+    if (v.length > 15) v = v.substring(0, 15);
+    v = v.replace(/(\d{3})(\d)/, '$1.$2');
+    v = v.replace(/(\d{4})(\d)/, '$1.$2');
+    v = v.replace(/(\d{4})(\d{1,4})$/, '$1.$2');
+    input.value = v;
+  }
+
+  function maskCPF(input) {
+    let v = input.value.replace(/\D/g, '');
+    if (v.length > 11) v = v.substring(0, 11);
+    v = v.replace(/(\d{3})(\d)/, '$1.$2');
+    v = v.replace(/(\d{3})(\d)/, '$1.$2');
+    v = v.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+    input.value = v;
+  }
+
+  function maskPhone(input) {
+    let v = input.value.replace(/\D/g, '');
+    if (v.length > 11) v = v.substring(0, 11);
+    if (v.length > 10) {
+      v = v.replace(/^(\d{2})(\d{5})(\d{4})$/, '($1) $2-$3');
+    } else if (v.length > 5) {
+      v = v.replace(/^(\d{2})(\d{4})(\d{0,4})$/, '($1) $2-$3');
+    } else if (v.length > 2) {
+      v = v.replace(/^(\d{2})(\d{0,5})$/, '($1) $2');
+    }
+    input.value = v;
+  }
+
+  function maskNIS(input) {
+    let v = input.value.replace(/\D/g, '');
+    if (v.length > 11) v = v.substring(0, 11);
+    v = v.replace(/(\d{3})(\d)/, '$1.$2');
+    v = v.replace(/(\d{5})(\d)/, '$1.$2');
+    v = v.replace(/(\d{2})(\d{1})$/, '$1-$2');
+    input.value = v;
+  }
+
+  function maskCEP(input) {
+    let v = input.value.replace(/\D/g, '');
+    if (v.length > 8) v = v.substring(0, 8);
+    v = v.replace(/(\d{5})(\d{1,3})$/, '$1-$2');
+    input.value = v;
+  }
+
+  // Dynamic Age Calculator
+  function calculateDynamicAge(dateString) {
+    const ageTextEl = document.getElementById('age-text');
+    const ageBox = document.getElementById('age-display');
+    if (!dateString) {
+      ageTextEl.innerText = 'Calculada após informar a data';
+      ageBox.classList.remove('bg-secondary-container/30', 'text-primary');
+      return;
+    }
+
+    const birth = new Date(dateString);
+    const now = new Date();
+    if (isNaN(birth.getTime()) || birth > now) {
+      ageTextEl.innerText = 'Data de nascimento futura ou inválida';
+      return;
+    }
+
+    let years = now.getFullYear() - birth.getFullYear();
+    let months = now.getMonth() - birth.getMonth();
+    let days = now.getDate() - birth.getDate();
+
+    if (days < 0) {
+      months--;
+      days += new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+    }
+    if (months < 0) {
+      years--;
+      months += 12;
+    }
+
+    let result = '';
+    if (years > 0) {
+      result = `${years} ano${years > 1 ? 's' : ''} e ${months} m${months === 1 ? 'ês' : 'eses'}`;
+    } else {
+      result = `${months} m${months === 1 ? 'ês' : 'eses'} e ${days} dia${days > 1 ? 's' : ''}`;
+    }
+
+    ageTextEl.innerText = result;
+    ageBox.classList.add('bg-secondary-container/30', 'text-primary');
+  }
+
+  function simulateCepLookup() {
+    const cepInput = document.getElementById('address-cep');
+    cepInput.value = '04182-010';
+    document.getElementById('address-street').value = 'Avenida Vila Esperança';
+    document.getElementById('address-neighborhood').value = 'Parque São José';
+    document.getElementById('address-city').value = 'São Paulo';
+    document.getElementById('address-uf').value = 'SP';
+    
+    const feedback = document.getElementById('cep-feedback');
+    feedback.innerText = '✓ Localizado!';
+    feedback.classList.remove('text-primary');
+    feedback.classList.add('text-secondary');
+    setTimeout(() => {
+      feedback.innerText = 'Auto-completar';
+      feedback.classList.remove('text-secondary');
+      feedback.classList.add('text-primary');
+    }, 3000);
+  }
+
+  function showToast(title, desc) {
+    const toast = document.getElementById('toast-success');
+    document.getElementById('toast-title').innerText = title;
+    document.getElementById('toast-desc').innerText = desc;
+    toast.classList.remove('translate-y-24', 'opacity-0');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    setTimeout(() => {
+      toast.classList.add('translate-y-24', 'opacity-0');
+      toast.classList.remove('translate-y-0', 'opacity-100');
+    }, 4000);
+  }
+
+  function submitChildForm() {
+    const name = document.getElementById('child-name').value;
+    if (!name) {
+      alert('Por favor, informe o Nome Completo da criança.');
+      document.getElementById('child-name').focus();
+      return;
+    }
+    showToast('Cadastro Concluído!', `${name} foi registrado(a) com sucesso.`);
+  }
+
+  function submitAndOpenTriage() {
+    const name = document.getElementById('child-name').value || 'Nova Criança';
+    showToast('Cadastro Salvo!', `Iniciando triagem antropométrica de ${name}...`);
+  }
+</script></main></div></body></html>

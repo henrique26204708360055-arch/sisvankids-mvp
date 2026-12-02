@@ -1,0 +1,660 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"inverse-surface":"#263143","secondary-container":"#6df5e1","outline-variant":"#bdc9c6","error-container":"#ffdad6","inverse-primary":"#80d5cb","background":"#f9f9ff","surface-variant":"#d8e3fb","on-surface-variant":"#3e4947","surface-dim":"#cfdaf2","tertiary-fixed":"#bdece2","surface-container":"#e7eeff","secondary":"#006b5f","surface-container-highest":"#d8e3fb","on-error":"#ffffff","tertiary-fixed-dim":"#a2d0c6","primary-fixed":"#9cf2e8","primary-fixed-dim":"#80d5cb","on-secondary":"#ffffff","on-primary-container":"#a3faef","on-primary":"#ffffff","primary-container":"#0f766e","secondary-fixed-dim":"#4fdbc8","surface-container-high":"#dee8ff","surface":"#f9f9ff","outline":"#6e7977","on-error-container":"#93000a","on-tertiary-container":"#c5f3ea","surface-container-low":"#f0f3ff","on-tertiary-fixed-variant":"#224e47","surface-container-lowest":"#ffffff","on-tertiary-fixed":"#00201c","on-surface":"#111c2d","on-secondary-container":"#006f64","surface-tint":"#006a63","tertiary-container":"#467169","inverse-on-surface":"#ecf1ff","on-primary-fixed":"#00201d","on-secondary-fixed":"#00201c","on-tertiary":"#ffffff","surface-bright":"#f9f9ff","primary":"#005c55","on-secondary-fixed-variant":"#005048","tertiary":"#2d5951","secondary-fixed":"#71f8e4","on-background":"#111c2d","on-primary-fixed-variant":"#00504a","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","space-xs":"0.25rem","margin":"2rem","gutter-sm":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-2xl":"3rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"headline-sm":["Inter"],"body-sm":["Inter"],"headline-xl":["Inter"],"headline-lg-mobile":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"label-sm":["Inter"],"metric-display":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"headline-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"600"}],"metric-display":["32px",{"lineHeight":"38px","fontWeight":"700"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant/30 z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm border-b border-outline-variant/20"><img alt="SISVANKids Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAMOloefOuuI2i4aq0ohqM9SHoisAbfzrLD2Ot5zf0duE6OoBO6gEGXXQStPf2QGFT4lzBq9Q7ipsFTYKZ4qWH4B2Ar-eQntdK721PsrIbWmJ50RggVD1kw3PaBpU0NRTMZfNHt4zIH0fRCTgZNqhJRBA2cJi83nXa_ZieI8bZeCd_8mbTDGasoRIrnHxTbFHpuJXHCAwHlXcgRWNvZAvJsbQ87OrT1waMvdjysdQLl9g"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">SISVANKids</span><span class="font-label-sm text-label-sm text-outline">Triagem &amp; Vulnerabilidade (Protótipo MVP)</span></div></div><div class="px-space-md py-space-sm"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider px-space-xs">Menu Principal</span></div><nav class="flex flex-col gap-1 px-space-sm" data-active-classes="bg-secondary-container text-on-secondary-container font-label-lg font-bold rounded-lg shadow-sm"><a aria-current="page" class="flex items-center justify-between px-space-md py-space-sm transition-all bg-secondary-container text-on-secondary-container font-label-lg font-bold rounded-lg shadow-sm" data-path="dashboard" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-lg text-label-lg">Dashboard</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="criancas" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">child_care</span><span class="font-label-lg text-label-lg">Crianças</span></div><span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-space-xs py-0.5 rounded-full">324</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="triagens" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">vital_signs</span><span class="font-label-lg text-label-lg">Triagens</span></div><span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-space-xs py-0.5 rounded-full font-semibold">12 pend.</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="acompanhamentos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">monitoring</span><span class="font-label-lg text-label-lg">Acompanhamentos</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="relatorios" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">bar_chart</span><span class="font-label-lg text-label-lg">Relatórios &amp; Análises</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="perfil" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">person</span><span class="font-label-lg text-label-lg">Meu Perfil</span></div></a></nav></div><div class="p-space-sm border-t border-outline-variant/20 bg-surface-container-lowest"><div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low mb-space-xs"><div class="flex items-center gap-space-sm overflow-hidden"><div class="relative flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4qPsD73Z3WttlhDImCC1SvwXIcaOmBao4fhjTs0JsiYDOlDMrz5NVAACTYz2f7JYZm9bJdvL8GW1Lo9WqHnskZArpFvJkE6HaOQDhRW49f0lcHKFP4_v3DPbCsmB4ZaP8xPfDwzUxGHBAP-ry0dsi3ENdi1ndvxxYRhekFaipwzUxbIQekMXzl0PWbQ93S1LtHa8lpbu3kXdHXqReMHWXG7NOYk_NucJLbmhHwD"><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-primary rounded-full border-2 border-surface-container-lowest"></span></div><div class="flex flex-col truncate"><span class="font-label-md text-label-md text-on-surface truncate">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline truncate">UBS Vila Esperança</span></div></div><div class="flex items-center gap-1"><button class="p-1 text-on-surface-variant hover:text-primary rounded transition-colors" title="Configurações" type="button"><span class="material-symbols-outlined text-[18px]">settings</span></button><button class="p-1 text-on-surface-variant hover:text-error rounded transition-colors" title="Sair" type="button"><span class="material-symbols-outlined text-[18px]">logout</span></button></div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant/30 z-40 px-space-gutter flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-space-lg flex-1 max-w-xl"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-10 pl-9 pr-12 rounded-lg bg-surface-container-low border border-outline-variant/40 font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Buscar criança por nome, CPF ou ID... ⌘K" type="text"><kbd class="absolute right-3 top-1/2 -translate-y-1/2 px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/40">⌘K</kbd></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-low border border-outline-variant/30 text-on-surface"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-outline leading-none">Unidade Ativa</span><span class="font-label-md text-label-md font-semibold text-on-surface leading-tight">UBS Vila Esperança</span></div><span class="material-symbols-outlined text-outline text-[16px] ml-1">expand_more</span></div><div class="h-6 w-[1px] bg-outline-variant/30 hidden md:block"></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4qPsD73Z3WttlhDImCC1SvwXIcaOmBao4fhjTs0JsiYDOlDMrz5NVAACTYz2f7JYZm9bJdvL8GW1Lo9WqHnskZArpFvJkE6HaOQDhRW49f0lcHKFP4_v3DPbCsmB4ZaP8xPfDwzUxGHBAP-ry0dsi3ENdi1ndvxxYRhekFaipwzUxbIQekMXzl0PWbQ93S1LtHa8lpbu3kXdHXqReMHWXG7NOYk_NucJLbmhHwD"><span class="absolute bottom-0 right-0 w-2 h-2 bg-primary rounded-full border border-surface-container-lowest"></span></div><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md font-semibold text-on-surface">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline">Pediatra / Nutricionista</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="p-space-lg max-w-[1440px] mx-auto w-full space-y-space-xl">
+<!-- Hero / Welcome Header -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-sm">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Olá, Dra. Luana Silva 👋</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            Turno Vigente: Manhã
+          </span>
+</div>
+<p class="font-body-md text-body-md text-outline">Painel de Acompanhamento e Triagem Nutricional (0 a 6 anos) • Protótipo Acadêmico</p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-outline">download</span>
+          Exportar Boletim Epidemiológico
+        </button>
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-sm transition-all transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+          + Realizar Nova Triagem
+        </button>
+</div>
+</div>
+<!-- Filter Bar (Period, Age Range, Unit) -->
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-space-md bg-surface-container-low p-space-md rounded-xl shadow-sm">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="font-label-md text-label-md text-outline flex items-center gap-1 pl-1">
+<span class="material-symbols-outlined text-[18px]">tune</span> Filtros rápidos:
+        </span>
+<!-- Period Buttons -->
+<div class="inline-flex rounded-lg bg-surface-container-lowest p-1 shadow-sm text-on-surface">
+<button class="px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md transition-all" type="button">Últimos 30 dias</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all" type="button">Trimestre</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all" type="button">Ano 2026</button>
+</div>
+<!-- Age Filter -->
+<div class="relative">
+<select class="appearance-none bg-surface-container-lowest text-on-surface font-label-md text-label-md pl-3 pr-8 py-2 rounded-lg shadow-sm cursor-pointer focus:outline-none">
+<option>Faixa Etária: Todas (0-6 anos)</option>
+<option>Lactentes (0 a 2 anos)</option>
+<option>Primeira Infância (2 a 4 anos)</option>
+<option>Pré-escolares (4 a 6 anos)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[16px]">expand_more</span>
+</div>
+<!-- UBS Status Chip -->
+<div class="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">apartment</span>
+<span>UBS Vila Esperança (Zona Leste)</span>
+</div>
+</div>
+<div class="flex items-center justify-end gap-2 text-outline font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-primary">science</span> Modo Demonstração • Base Fictícia Simulada</div>
+</div>
+<!-- Main KPI Cards (4 Cards) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Card 1: Total Crianças -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-outline">Total Crianças Cadastradas</span>
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">child_care</span>
+</div>
+</div>
+<div class="my-space-sm">
+<span class="font-metric-display text-metric-display text-on-surface">1.482</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span> +5.4%
+          </span>
+<span class="font-body-sm text-body-sm text-outline">vs. mês anterior</span>
+</div>
+</div>
+<!-- Card 2: Triagens no Mês -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-outline">Triagens Realizadas (Mês)</span>
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">vital_signs</span>
+</div>
+</div>
+<div class="my-space-sm">
+<span class="font-metric-display text-metric-display text-on-surface">384</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span> +12.8%
+          </span>
+<span class="font-body-sm text-body-sm text-outline">Meta: 350 avaliações</span>
+</div>
+</div>
+<!-- Card 3: Acompanhamento Ativo -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-outline">Acompanhamento Ativo</span>
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[22px]">clinical_notes</span>
+</div>
+</div>
+<div class="my-space-sm">
+<span class="font-metric-display text-metric-display text-on-surface">142</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+            94 dentro do prazo
+          </span>
+<span class="font-body-sm text-body-sm text-outline">66% de adesão</span>
+</div>
+</div>
+<!-- Card 4: Visita Pendente / Alerta -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-outline">Visitas Domiciliares Pendentes</span>
+<div class="w-10 h-10 rounded-xl bg-error-container flex items-center justify-center text-on-error-container">
+<span class="material-symbols-outlined text-[22px]">notification_important</span>
+</div>
+</div>
+<div class="my-space-sm flex items-baseline gap-2">
+<span class="font-metric-display text-metric-display text-error">18</span>
+<span class="font-label-sm text-label-sm text-error">Requer atenção imediata</span>
+</div>
+<div class="flex items-center gap-1 font-body-sm text-body-sm text-outline">
+<span class="material-symbols-outlined text-[16px] text-error">priority_high</span>
+          Agente Comunitário em campo hoje
+        </div>
+</div>
+</div>
+<!-- Risk Stratification Summary Banner -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Estratificação Epidemiológica por Risco Nutricional</h2>
+<p class="font-body-sm text-body-sm text-outline">Critérios integrados SISVAN/OMS (P/I, E/I, IMC/I) e Vulnerabilidade Familiar (Escala BVS)</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-outline">Amostra Global: 1.482 crianças</span>
+</div>
+</div>
+<!-- Linear Multi-segment Progress Bar -->
+<div class="w-full h-3 rounded-full bg-surface-container-high overflow-hidden flex">
+<div class="h-full bg-secondary transition-all" style="width: 68%" title="Baixo Risco: 68%"></div>
+<div class="h-full bg-tertiary transition-all" style="width: 22%" title="Risco Moderado: 22%"></div>
+<div class="h-full bg-error transition-all" style="width: 10%" title="Alto Risco: 10%"></div>
+</div>
+<!-- Segment Detail Cards (3 Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-xs">
+<!-- Baixo Risco -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-lowest text-secondary font-label-md text-label-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+              Baixo Risco
+            </span>
+<span class="font-headline-sm text-headline-sm text-secondary">68%</span>
+</div>
+<div class="font-metric-display text-[24px] text-on-surface leading-tight font-bold">1.008 <span class="font-body-sm text-body-sm text-outline font-normal">crianças</span></div>
+<p class="font-body-sm text-body-sm text-outline">
+            Manutenção de rotina e acompanhamento semestral. Indicadores de crescimento normais e segurança alimentar assegurada.
+          </p>
+</div>
+<!-- Risco Moderado -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-lowest text-tertiary font-label-md text-label-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+              Risco Moderado
+            </span>
+<span class="font-headline-sm text-headline-sm text-tertiary">22%</span>
+</div>
+<div class="font-metric-display text-[24px] text-on-surface leading-tight font-bold">326 <span class="font-body-sm text-body-sm text-outline font-normal">crianças</span></div>
+<p class="font-body-sm text-body-sm text-outline">
+            Alerta para desaceleração na curva ponderal ou histórico recente de infecções. Requer suplementação profilática (vitamina A/ferro).
+          </p>
+</div>
+<!-- Alto Risco -->
+<div class="p-space-md rounded-xl bg-error-container/30 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-lowest text-error font-label-md text-label-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+              Alto Risco
+            </span>
+<span class="font-headline-sm text-headline-sm text-error">10%</span>
+</div>
+<div class="font-metric-display text-[24px] text-on-surface leading-tight font-bold">148 <span class="font-body-sm text-body-sm text-outline font-normal">crianças</span></div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Prioridade imediata: Z-Score &lt; -3, desnutrição aguda ou grave insegurança alimentar domiciliar. Encaminhamento multi-setorial.
+          </p>
+</div>
+</div>
+</div>
+<!-- Charts Section: 2 Columns Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Chart Left: Evolução Mensal de Triagens Nutricionais vs Vulnerabilidade (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-md">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Evolução Mensal: Triagens vs. Vulnerabilidade Detectada</h3>
+<p class="font-body-sm text-body-sm text-outline">Comparativo histórico dos últimos 8 meses com curva analítica</p>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Triagens</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Vulneráveis</span>
+</div>
+</div>
+</div>
+<!-- Interactive SVG Area Chart -->
+<div class="relative w-full h-64 pt-space-sm">
+<svg class="w-full h-full overflow-visible" preserveAspectRatio="none" viewBox="0 0 600 220">
+<defs>
+<linearGradient id="areaGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#0F766E" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#0F766E" stop-opacity="0.0"></stop>
+</linearGradient>
+<linearGradient id="vulnGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#6df5e1" stop-opacity="0.4"></stop>
+<stop offset="100%" stop-color="#6df5e1" stop-opacity="0.0"></stop>
+</linearGradient>
+</defs>
+<!-- Light Horizontal Grid lines -->
+<line stroke="#dee8ff" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="600" y1="30" y2="30"></line>
+<line stroke="#dee8ff" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="600" y1="80" y2="80"></line>
+<line stroke="#dee8ff" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="600" y1="130" y2="130"></line>
+<line stroke="#dee8ff" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="600" y1="180" y2="180"></line>
+<!-- Vulnerability Area (Teal light) -->
+<path d="M 0 170 Q 75 160 150 145 T 300 120 T 450 140 T 600 110 L 600 200 L 0 200 Z" fill="url(#vulnGradient)"></path>
+<path d="M 0 170 Q 75 160 150 145 T 300 120 T 450 140 T 600 110" fill="none" stroke="#6df5e1" stroke-width="2"></path>
+<!-- Main Triages Path (Bold Dark Teal) -->
+<path d="M 0 140 Q 75 110 150 130 T 300 60 T 450 95 T 600 45 L 600 200 L 0 200 Z" fill="url(#areaGradient)"></path>
+<path d="M 0 140 Q 75 110 150 130 T 300 60 T 450 95 T 600 45" fill="none" stroke="#005c55" stroke-width="3"></path>
+<!-- Dynamic Data Peak Badge -->
+<circle cx="300" cy="60" fill="#005c55" r="5" stroke="#ffffff" stroke-width="2"></circle>
+<circle cx="600" cy="45" fill="#005c55" r="5" stroke="#ffffff" stroke-width="2"></circle>
+</svg>
+<!-- Tooltip pill positioned over peak -->
+<div class="absolute top-2 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-2.5 py-1 rounded shadow-md text-center pointer-events-none flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+              Pico Jun/Jul: 384 Triagens
+            </div>
+</div>
+<!-- X-Axis Labels -->
+<div class="flex justify-between items-center text-outline font-label-sm text-label-sm pt-2">
+<span>Mar</span>
+<span>Abr</span>
+<span>Mai</span>
+<span>Jun</span>
+<span>Jul</span>
+<span>Ago</span>
+<span>Set</span>
+<span class="font-semibold text-primary">Out (Atual)</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">insights</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">A taxa de resolução precoce aumentou 18% com o reforço da busca ativa comunitária.</span>
+</div>
+<button class="text-primary hover:text-secondary font-label-sm text-label-sm flex items-center" type="button">
+            Ver detalhes <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Chart Right: Distribuição por Faixa Etária e Risco (5 cols) -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Distribuição por Faixa Etária</h3>
+<p class="font-body-sm text-body-sm text-outline">Casos categorizados por vulnerabilidade</p>
+</div>
+<button class="p-1 text-outline hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+<!-- Grouped Bar Chart Visual Mock -->
+<div class="space-y-space-md py-space-xs">
+<!-- Grupo 0 - 6 meses -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface">0 a 6 meses (Aleitamento Exclusivo)</span>
+<span class="font-label-sm text-label-sm text-outline">214 crianças</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container-high overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 82%"></div>
+<div class="bg-tertiary h-full" style="width: 12%"></div>
+<div class="bg-error h-full" style="width: 6%"></div>
+</div>
+</div>
+<!-- Grupo 6m - 2 anos -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface">6 meses a 2 anos (Alimentação Complementar)</span>
+<span class="font-label-sm text-label-sm text-outline">486 crianças</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container-high overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 61%"></div>
+<div class="bg-tertiary h-full" style="width: 26%"></div>
+<div class="bg-error h-full" style="width: 13%"></div>
+</div>
+</div>
+<!-- Grupo 2 - 4 anos -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface">2 a 4 anos (Primeira Infância)</span>
+<span class="font-label-sm text-label-sm text-outline">420 crianças</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container-high overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 69%"></div>
+<div class="bg-tertiary h-full" style="width: 21%"></div>
+<div class="bg-error h-full" style="width: 10%"></div>
+</div>
+</div>
+<!-- Grupo 4 - 6 anos -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface">4 a 6 anos (Pré-escolares)</span>
+<span class="font-label-sm text-label-sm text-outline">362 crianças</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container-high overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 72%"></div>
+<div class="bg-tertiary h-full" style="width: 20%"></div>
+<div class="bg-error h-full" style="width: 8%"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/20 flex items-center justify-between text-outline font-label-sm text-label-sm">
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Baixo</span>
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span> Moderado</span>
+<span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-error"></span> Alto</span>
+</div>
+<span class="text-on-surface font-medium">Faixa mais crítica: 6m - 2a</span>
+</div>
+</div>
+</div>
+<!-- Section: Casos Prioritários para Intervenção (Table with actionable priority flows) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="p-space-lg flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm bg-surface-container-lowest">
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Casos Prioritários para Intervenção Imediata</h2>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">5 Críticos</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline">Crianças com sinalizadores de desnutrição severa, perda ponderal súbita ou vulnerabilidade sociofamiliar extrema</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-label-sm text-label-sm hover:bg-surface-container transition-colors" type="button">
+            Filtrar por Gravidade
+          </button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-primary font-label-sm text-label-sm hover:bg-surface-container transition-colors flex items-center gap-1" type="button">
+            Ver Fila Completa (18) <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-outline font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-space-md">Criança / Identificação</th>
+<th class="py-3 px-space-md">Idade / Sexo</th>
+<th class="py-3 px-space-md">Classificação de Risco da Triagem <span class="block text-[11px] font-normal text-outline normal-case">Dado simulado / Protótipo</span></th>
+<th class="py-3 px-space-md">Fator Clínico Principal</th>
+<th class="py-3 px-space-md">Unidade de Saúde</th>
+<th class="py-3 px-space-md text-right">Ação Recomendada</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high text-on-surface font-body-sm text-body-sm">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-label-lg shadow-xs flex-shrink-0">EG</div>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Enzo Gabriel S.</div>
+<div class="font-body-sm text-body-sm text-outline">ID: #SK-8921 • CNS: 7048...12</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-medium">1 ano e 2 meses</span>
+<div class="text-outline font-body-sm text-body-sm">Masculino</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Alto Risco (Z-Score &lt; -3)
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-medium text-error">Peso/Idade abaixo do percentil 0.1</div>
+<div class="text-outline font-body-sm text-body-sm">Insegurança alimentar severa (BVS-3)</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-medium">UBS Vila Esperança</span>
+<div class="text-outline">Microárea 04</div>
+</td>
+<td class="py-space-md px-space-md text-right">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">stethoscope</span>
+                  Iniciar Acompanhamento
+                </button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-bold text-label-lg shadow-xs flex-shrink-0">MH</div>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Maysa Helena Ribeiro</div>
+<div class="font-body-sm text-body-sm text-outline">ID: #SK-8750 • CNS: 8901...44</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-medium">2 anos e 7 meses</span>
+<div class="text-outline font-body-sm text-body-sm">Feminino</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Alto Risco Clínico
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-medium text-error">Queda de 2 desvios-padrão no mês</div>
+<div class="text-outline font-body-sm text-body-sm">Sintomas diarreicos recorrentes</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-medium">UBS Vila Esperança</span>
+<div class="text-outline">Microárea 02</div>
+</td>
+<td class="py-space-md px-space-md text-right">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">stethoscope</span>
+                  Iniciar Acompanhamento
+                </button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-primary flex items-center justify-center font-bold text-label-lg shadow-xs flex-shrink-0">KV</div>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Kauã Vinícius N.</div>
+<div class="font-body-sm text-body-sm text-outline">ID: #SK-9104 • CNS: 9321...90</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-medium">8 meses</span>
+<div class="text-outline font-body-sm text-body-sm">Masculino</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Risco Moderado
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-medium text-tertiary">Desmame precoce não assistido</div>
+<div class="text-outline font-body-sm text-body-sm">Baixa ingesta calórica identificada</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-medium">UBS Jardim Aurora</span>
+<div class="text-outline">Microárea 07</div>
+</td>
+<td class="py-space-md px-space-md text-right">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">visibility</span>
+                  Revisar Triagem
+                </button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-label-lg shadow-xs flex-shrink-0">SM</div>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Sophia Marinho Prado</div>
+<div class="font-body-sm text-body-sm text-outline">ID: #SK-8419 • CNS: 7120...05</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-medium">3 anos e 11 meses</span>
+<div class="text-outline font-body-sm text-body-sm">Feminino</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Risco Moderado
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-medium text-on-surface">Estatura/Idade no percentil 3</div>
+<div class="text-outline font-body-sm text-body-sm">Atraso na vacinação de rotina</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="font-medium">UBS Vila Esperança</span>
+<div class="text-outline">Microárea 01</div>
+</td>
+<td class="py-space-md px-space-md text-right">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">visibility</span>
+                  Revisar Triagem
+                </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Split Section: Últimas Triagens Realizadas (List) & Ações de Suporte (Side Card) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- List: Últimas Triagens Realizadas (8 cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Últimas Triagens Realizadas na Unidade</h2>
+<p class="font-body-sm text-body-sm text-outline">Registro em tempo real das coletas antropométricas</p>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-1" href="#">
+              Ver histórico completo <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<div class="space-y-space-sm">
+<!-- Item 1 -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container/40 text-on-secondary-container flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Arthur Miguel Castilho (5a 2m)</div>
+<div class="font-body-sm text-body-sm text-outline">Triagem Antropométrica de Rotina • Hoje, às 10:42</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Eutrófico (Baixo Risco)
+                </span>
+<div class="text-right hidden sm:block">
+<span class="font-label-sm text-label-sm text-on-surface block">ACS Valéria Matos</span>
+<span class="font-body-sm text-body-sm text-outline">Equipe Saúde da Família 02</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-tertiary flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Beatriz de Souza (11 meses)</div>
+<div class="font-body-sm text-body-sm text-outline">Retorno Ponderal e Avaliação Alimentar • Hoje, às 09:15</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-lowest text-tertiary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Risco Moderado
+                </span>
+<div class="text-right hidden sm:block">
+<span class="font-label-sm text-label-sm text-on-surface block">Dra. Luana Silva</span>
+<span class="font-body-sm text-body-sm text-outline">Consultório 03</span>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-error-container/60 text-error flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[20px]">crisis_alert</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Lucas Gabriel Moura (3a 4m)</div>
+<div class="font-body-sm text-body-sm text-outline">Busca Ativa Domiciliar • Ontem, às 16:30</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-lowest text-error font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Alto Risco (Encaminhado)
+                </span>
+<div class="text-right hidden sm:block">
+<span class="font-label-sm text-label-sm text-on-surface block">Enf. Marcos Dias</span>
+<span class="font-body-sm text-body-sm text-outline">Coordenação e-SUS</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-sm border-t border-outline-variant/20">
+<span class="font-body-sm text-body-sm text-outline">Mostrando 3 de 384 triagens realizadas neste ciclo</span>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container flex items-center justify-center disabled:opacity-50" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Action / Guide Card (4 cols) -->
+<div class="lg:col-span-4 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">contact_support</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Protocolo de Intervenção Rápida</h3>
+</div>
+<p class="font-body-sm text-body-sm text-outline mb-space-md">Diretrizes Educativas e Metodológicas (Protótipo para Validação) orientadas pelos referenciais técnicos de apoio à decisão clínica e comunitária.</p>
+<div class="space-y-space-sm">
+<!-- Step Guide 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center justify-center flex-shrink-0">1</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Z-Score &lt; -3 (Magreza Severa)</span>
+<span class="font-body-sm text-body-sm text-outline">Agendar consulta médica em até 48h e notificar Núcleo de Assistência Social (CRAS).</span>
+</div>
+</div>
+<!-- Step Guide 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm flex items-center justify-center flex-shrink-0">2</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Risco Social Elevado</span>
+<span class="font-body-sm text-body-sm text-outline">Incluir na rota de visita quinzenal do Agente de Saúde e ofertar oficinas de culinária saudável.</span>
+</div>
+</div>
+<!-- Step Guide 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center flex-shrink-0">3</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Suplementação de Micronutrientes</span>
+<span class="font-body-sm text-body-sm text-outline">Dispensação direta de Sulfato Ferroso e Megadose de Vitamina A na farmácia da UBS.</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm">
+<button class="w-full py-2.5 px-4 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-label-lg text-label-lg flex items-center justify-center gap-2 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+            Abrir Manual de Condutas SISVAN
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div>
+
+</body></html>

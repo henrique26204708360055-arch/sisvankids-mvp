@@ -1,0 +1,21 @@
+# Dependências e artefatos de build
+node_modules/
+dist/
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+!.env.example
+
+# Bancos de dados SQLite locais (registros de teste/execução)
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite*
+
+# Logs e arquivos temporários
+*.log
+.playwright-cli/
+.DS_Store

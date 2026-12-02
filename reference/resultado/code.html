@@ -1,0 +1,428 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"inverse-surface":"#263143","secondary-container":"#6df5e1","outline-variant":"#bdc9c6","error-container":"#ffdad6","inverse-primary":"#80d5cb","background":"#f9f9ff","surface-variant":"#d8e3fb","on-surface-variant":"#3e4947","surface-dim":"#cfdaf2","tertiary-fixed":"#bdece2","surface-container":"#e7eeff","secondary":"#006b5f","surface-container-highest":"#d8e3fb","on-error":"#ffffff","tertiary-fixed-dim":"#a2d0c6","primary-fixed":"#9cf2e8","primary-fixed-dim":"#80d5cb","on-secondary":"#ffffff","on-primary-container":"#a3faef","on-primary":"#ffffff","primary-container":"#0f766e","secondary-fixed-dim":"#4fdbc8","surface-container-high":"#dee8ff","surface":"#f9f9ff","outline":"#6e7977","on-error-container":"#93000a","on-tertiary-container":"#c5f3ea","surface-container-low":"#f0f3ff","on-tertiary-fixed-variant":"#224e47","surface-container-lowest":"#ffffff","on-tertiary-fixed":"#00201c","on-surface":"#111c2d","on-secondary-container":"#006f64","surface-tint":"#006a63","tertiary-container":"#467169","inverse-on-surface":"#ecf1ff","on-primary-fixed":"#00201d","on-secondary-fixed":"#00201c","on-tertiary":"#ffffff","surface-bright":"#f9f9ff","primary":"#005c55","on-secondary-fixed-variant":"#005048","tertiary":"#2d5951","secondary-fixed":"#71f8e4","on-background":"#111c2d","on-primary-fixed-variant":"#00504a","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","space-xs":"0.25rem","margin":"2rem","gutter-sm":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-2xl":"3rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"headline-sm":["Inter"],"body-sm":["Inter"],"headline-xl":["Inter"],"headline-lg-mobile":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"label-sm":["Inter"],"metric-display":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"headline-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"600"}],"metric-display":["32px",{"lineHeight":"38px","fontWeight":"700"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant/30 z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm border-b border-outline-variant/20"><img alt="SISVANKids Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAMOloefOuuI2i4aq0ohqM9SHoisAbfzrLD2Ot5zf0duE6OoBO6gEGXXQStPf2QGFT4lzBq9Q7ipsFTYKZ4qWH4B2Ar-eQntdK721PsrIbWmJ50RggVD1kw3PaBpU0NRTMZfNHt4zIH0fRCTgZNqhJRBA2cJi83nXa_ZieI8bZeCd_8mbTDGasoRIrnHxTbFHpuJXHCAwHlXcgRWNvZAvJsbQ87OrT1waMvdjysdQLl9g"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">SISVANKids</span><span class="font-label-sm text-label-sm text-outline">Triagem &amp; Vulnerabilidade</span></div></div><div class="px-space-md py-space-sm"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider px-space-xs">Menu Principal</span></div><nav class="flex flex-col gap-1 px-space-sm" data-active-classes="bg-secondary-container text-on-secondary-container font-label-lg font-bold rounded-lg shadow-sm"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="dashboard" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-lg text-label-lg">Dashboard</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="criancas" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">child_care</span><span class="font-label-lg text-label-lg">Crianças</span></div><span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-space-xs py-0.5 rounded-full">324</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="triagens" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">vital_signs</span><span class="font-label-lg text-label-lg">Triagens</span></div><span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-space-xs py-0.5 rounded-full font-semibold">12 pend.</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="acompanhamentos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">monitoring</span><span class="font-label-lg text-label-lg">Acompanhamentos</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="relatorios" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">bar_chart</span><span class="font-label-lg text-label-lg">Relatórios &amp; Análises</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="perfil" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">person</span><span class="font-label-lg text-label-lg">Meu Perfil</span></div></a></nav></div><div class="p-space-sm border-t border-outline-variant/20 bg-surface-container-lowest"><div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low mb-space-xs"><div class="flex items-center gap-space-sm overflow-hidden"><div class="relative flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4qPsD73Z3WttlhDImCC1SvwXIcaOmBao4fhjTs0JsiYDOlDMrz5NVAACTYz2f7JYZm9bJdvL8GW1Lo9WqHnskZArpFvJkE6HaOQDhRW49f0lcHKFP4_v3DPbCsmB4ZaP8xPfDwzUxGHBAP-ry0dsi3ENdi1ndvxxYRhekFaipwzUxbIQekMXzl0PWbQ93S1LtHa8lpbu3kXdHXqReMHWXG7NOYk_NucJLbmhHwD"><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-primary rounded-full border-2 border-surface-container-lowest"></span></div><div class="flex flex-col truncate"><span class="font-label-md text-label-md text-on-surface truncate">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline truncate">UBS Vila Esperança</span></div></div><div class="flex items-center gap-1"><button class="p-1 text-on-surface-variant hover:text-primary rounded transition-colors" title="Configurações" type="button"><span class="material-symbols-outlined text-[18px]">settings</span></button><button class="p-1 text-on-surface-variant hover:text-error rounded transition-colors" title="Sair" type="button"><span class="material-symbols-outlined text-[18px]">logout</span></button></div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant/30 z-40 px-space-gutter flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-space-lg flex-1 max-w-xl"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-10 pl-9 pr-12 rounded-lg bg-surface-container-low border border-outline-variant/40 font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Buscar criança por nome, CPF ou ID... ⌘K" type="text"><kbd class="absolute right-3 top-1/2 -translate-y-1/2 px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/40">⌘K</kbd></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-low border border-outline-variant/30 text-on-surface"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-outline leading-none">Unidade Ativa</span><span class="font-label-md text-label-md font-semibold text-on-surface leading-tight">UBS Vila Esperança</span></div><span class="material-symbols-outlined text-outline text-[16px] ml-1">expand_more</span></div><div class="h-6 w-[1px] bg-outline-variant/30 hidden md:block"></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4qPsD73Z3WttlhDImCC1SvwXIcaOmBao4fhjTs0JsiYDOlDMrz5NVAACTYz2f7JYZm9bJdvL8GW1Lo9WqHnskZArpFvJkE6HaOQDhRW49f0lcHKFP4_v3DPbCsmB4ZaP8xPfDwzUxGHBAP-ry0dsi3ENdi1ndvxxYRhekFaipwzUxbIQekMXzl0PWbQ93S1LtHa8lpbu3kXdHXqReMHWXG7NOYk_NucJLbmhHwD"><span class="absolute bottom-0 right-0 w-2 h-2 bg-primary rounded-full border border-surface-container-lowest"></span></div><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md font-semibold text-on-surface">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline">Pediatra / Nutricionista</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Interactive Toast Notification -->
+<div class="w-full bg-secondary text-on-secondary px-space-gutter py-space-sm shadow-md transition-all duration-300 flex items-center justify-between" id="toast-banner">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">verified</span>
+<span class="font-label-md text-label-md">Protocolo Registrado em Ambiente de Demonstração (MVP Acadêmico) • Simulação de Fluxo</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm opacity-90 hidden sm:inline">Autenticação: #SISVAN-SEC-2026-X89</span>
+<button class="p-1 hover:bg-surface-tint/20 rounded text-on-secondary" onclick="document.getElementById('toast-banner').style.display='none'">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</div>
+<div class="p-space-gutter lg:p-space-xl max-w-7xl mx-auto w-full flex flex-col gap-space-xl">
+<!-- Top Step / Flow Status Bar -->
+<div class="flex items-center justify-between bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center gap-space-md">
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</a>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Etapa 4 de 4 Concluída</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Relatório Consolidado</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">Resultado da Triagem Integral</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="hidden md:inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container-low text-on-surface-variant rounded-full font-label-md text-label-md"><span class="material-symbols-outlined text-[16px] text-primary">task_alt</span> Registro de Triagem Finalizado (Simulação)</span>
+<button class="px-space-md py-2 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-lg text-label-lg flex items-center gap-2" onclick="window.print()">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span class="hidden sm:inline">Imprimir Laudo</span>
+</button>
+</div>
+</div>
+<!-- Banner de Sucesso e Conclusão -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="absolute top-0 left-0 bottom-0 w-2.5 bg-primary"></div>
+<div class="p-space-lg lg:p-space-xl flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="flex items-start gap-space-md">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/60 text-on-secondary-container flex items-center justify-center flex-shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2.5 py-0.5 rounded-full font-semibold">Triagem Finalizada</span>
+<span class="font-label-sm text-label-sm text-outline">Protocolo: <strong class="text-on-surface font-semibold">#TR-2026-0841</strong></span>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="font-label-sm text-label-sm text-outline">18 de Fevereiro de 2026, 10:45</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mt-1">Triagem Nutricional e Social Concluída com Sucesso</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Avaliação realizada por <strong class="text-on-surface">Dra. Luana Silva</strong> (CRM/CRN 48219-SP — Pediatra / Nutricionista) na Unidade <span class="text-primary font-medium">UBS Vila Esperança</span>.
+            </p>
+</div>
+</div>
+<!-- Identificação Rápida da Criança -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center gap-space-md min-w-[280px] lg:max-w-xs self-stretch lg:self-auto">
+<div class="relative flex-shrink-0"><div class="w-14 h-14 rounded-full bg-primary/15 text-primary border-2 border-primary/20 flex items-center justify-center font-bold text-headline-sm shadow-sm">EG</div><span class="absolute -bottom-1 -right-1 bg-error text-on-error p-0.5 rounded-full w-4 h-4 flex items-center justify-center text-[10px] font-bold">!</span></div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Criança Avaliada</span>
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Enzo Gabriel Santos</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-md text-label-md text-primary font-semibold">2a 4m</span>
+<span class="text-outline text-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-outline truncate" title="890 1204 9812 0001">CNS: 890 1204...</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Destaque Central: Estratificação de Risco do Sistema (Apoio à Decisão) -->
+<div class="bg-error-container text-on-error-container rounded-xl p-space-lg lg:p-space-xl shadow-md relative overflow-hidden">
+<!-- Decorative Backdrop Graphic -->
+<div class="absolute -right-8 -bottom-8 w-48 h-48 rounded-full bg-error/10 pointer-events-none blur-2xl"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg relative z-10">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-error text-on-error flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold bg-error text-on-error px-2 py-0.5 rounded">Classificação de risco da triagem (Dado simulado para validação)</span>
+<span class="font-label-sm text-label-sm text-on-error-container/80">Critério Triplo: Antropometria + Consumo + Domicílio</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-error-container mt-1">ALTO RISCO (INTERVENÇÃO PRIORITÁRIA)</h2>
+<p class="font-body-lg text-body-lg text-on-error-container mt-1 max-w-3xl">
+              Identificado déficit ponderal crítico com desvio padrão <span class="font-bold underline">Escore-Z &lt; -3</span> associado a insegurança alimentar e vulnerabilidade social severa. A conduta requer encaminhamento clínico imediato e rede intersetorial ativa.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest/80 backdrop-blur-md p-space-md rounded-xl text-on-surface flex flex-col gap-2 min-w-[240px] shadow-sm">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Ação Recomendada</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[20px]">timer</span>
+<span class="font-label-lg text-label-lg font-bold text-error">Prazo Máximo: 48h</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">
+            Acionamento simultâneo do médico responsável da ESF e assistente social do CRAS de abrangência.
+          </p>
+</div>
+</div>
+<!-- Estrutura Comparativa Visual de Níveis de Risco (Requisito: demonstrar os 3 níveis acessíveis) -->
+<div class="mt-space-lg pt-space-md bg-surface-container-lowest/50 backdrop-blur-sm -mx-space-lg lg:-mx-space-xl -mb-space-lg lg:-mb-space-xl p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface">
+<span class="font-label-md text-label-md text-on-surface-variant font-semibold">Escala Comparativa do SISVANKids:</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm w-full md:w-auto flex-1 max-w-3xl">
+<!-- Baixo Risco -->
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-lowest shadow-sm opacity-60">
+<span class="w-3 h-3 rounded-full bg-secondary flex-shrink-0"></span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Baixo Risco</span>
+<span class="font-label-sm text-label-sm text-outline">Escore Z ≥ -1.0 | Adequado</span>
+</div>
+</div>
+<!-- Moderado Risco -->
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-lowest shadow-sm opacity-60">
+<span class="w-3 h-3 rounded-full bg-[#D97706] flex-shrink-0"></span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Risco Moderado</span>
+<span class="font-label-sm text-label-sm text-outline">-3.0 &lt; Z &lt; -2.0 | Atenção</span>
+</div>
+</div>
+<!-- Alto Risco (Selecionado) -->
+<div class="flex items-center gap-2 p-2 rounded-lg bg-error-container shadow-sm border-2 border-error">
+<span class="material-symbols-outlined text-error text-[18px]" style="font-variation-settings: 'FILL' 1;">emergency</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-error-container">Alto Risco (Ativo)</span>
+<span class="font-label-sm text-label-sm text-on-error-container/80">Z ≤ -3.0 ou Alerta Social</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Detalhamento dos Eixos: 2 Cards Lado a Lado -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg">
+<!-- Eixo 1: Indicadores Antropométricos e Nutricionais -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm flex flex-col justify-between">
+<div>
+<!-- Header do Eixo -->
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">straighten</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Eixo 1</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Indicadores Antropométricos &amp; Nutricionais</h3>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-error-container text-on-error-container px-2.5 py-1 rounded-full font-bold">
+              Crítico
+            </span>
+</div>
+<!-- Métricas Básicas em Grid -->
+<div class="grid grid-cols-3 gap-space-sm py-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Peso Atual</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold mt-1">9.100 <span class="font-label-md text-label-md font-normal text-outline">kg</span></span>
+<span class="font-label-sm text-label-sm text-error mt-0.5">Esperado: ~12.5 kg</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Estatura</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold mt-1">81.5 <span class="font-label-md text-label-md font-normal text-outline">cm</span></span>
+<span class="font-label-sm text-label-sm text-[#D97706] mt-0.5">Esperado: ~88.0 cm</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Índice IMC</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold mt-1">13.7 <span class="font-label-md text-label-md font-normal text-outline">kg/m²</span></span>
+<span class="font-label-sm text-label-sm text-error mt-0.5">Déficit Acentuado</span>
+</div>
+</div>
+<!-- Escores-Z com Barras de Visualização Gráfica -->
+<div class="flex flex-col gap-space-md py-space-sm">
+<!-- Escore Z Peso/Idade -->
+<div class="p-space-md rounded-xl bg-error-container/30 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[18px]">emergency</span>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Escore-Z Peso para Idade (P/I)</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold text-error">-3.12 DP</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Classificação OMS: <strong class="text-error font-semibold">Muito Baixo Peso para a Idade</strong></p>
+<!-- Mini Curva Visual -->
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden relative">
+<div class="absolute left-0 top-0 bottom-0 bg-error w-[15%]"></div>
+<div class="absolute left-[15%] top-0 bottom-0 bg-[#FDE68A] w-[20%]"></div>
+<div class="absolute left-[35%] top-0 bottom-0 bg-secondary-container w-[40%]"></div>
+<div class="absolute left-[10%] top-0 bottom-0 w-2.5 h-2.5 -mt-0.5 bg-error rounded-full shadow-md"></div>
+</div>
+</div>
+<!-- Escore Z Estatura/Idade -->
+<div class="p-space-md rounded-xl bg-[#FEF3C7]/40 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#D97706] text-[18px]">warning_amber</span>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Escore-Z Estatura para Idade (E/I)</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold text-[#D97706]">-2.35 DP</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Classificação OMS: <strong class="text-[#D97706] font-semibold">Baixa Estatura para a Idade (Comprometimento Crônico)</strong></p>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden relative">
+<div class="absolute left-0 top-0 bottom-0 bg-error w-[15%]"></div>
+<div class="absolute left-[15%] top-0 bottom-0 bg-[#FDE68A] w-[20%]"></div>
+<div class="absolute left-[35%] top-0 bottom-0 bg-secondary-container w-[40%]"></div>
+<div class="absolute left-[20%] top-0 bottom-0 w-2.5 h-2.5 -mt-0.5 bg-[#D97706] rounded-full shadow-md"></div>
+</div>
+</div>
+</div>
+<!-- Hábitos e Consumo Alimentar -->
+<div class="mt-space-md p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">restaurant</span>
+              Padrão Alimentar Reportado
+            </span>
+<ul class="text-body-sm text-on-surface-variant space-y-1 list-disc list-inside">
+<li>Insegurança alimentar classificada como moderada no domicílio.</li>
+<li>Aleitamento materno interrompido precocemente aos 4 meses.</li>
+<li>Consumo insuficiente e irregular de fontes proteicas de alto valor biológico e micronutrientes (ferro/zinco/vitamina A).</li>
+</ul>
+</div>
+</div>
+<!-- Mini Footer do Card -->
+<div class="pt-space-md mt-space-md flex items-center justify-between text-outline text-label-sm">
+<span>Curvas de Crescimento: Padrão OMS 2006</span>
+<a class="text-primary hover:underline font-label-sm font-semibold flex items-center gap-0.5" href="#">
+            Ver Gráfico Completo
+            <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Eixo 2: Vulnerabilidade Socioeconômica e Domiciliar -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm flex flex-col justify-between">
+<div>
+<!-- Header do Eixo -->
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">family_restroom</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Eixo 2</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Vulnerabilidade Socioeconômica &amp; Domiciliar</h3>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-[#FEF3C7] text-[#D97706] px-2.5 py-1 rounded-full font-bold">
+              Moderada a Alta
+            </span>
+</div>
+<!-- Indicadores Sociais Principais -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm py-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Renda Familiar Per Capita</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold mt-1">R$ 210,00 <span class="font-label-sm text-label-sm font-normal text-outline">/mês</span></span>
+<span class="font-label-sm text-label-sm text-error mt-0.5 font-semibold">Linha de Pobreza Extrema</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Benefício e Registro</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1 truncate">CadÚnico Ativo</span>
+<span class="font-label-sm text-label-sm text-primary mt-0.5">Bolsa Família com pendência condicional</span>
+</div>
+</div>
+<!-- Condições de Moradia & Saneamento -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm mb-space-md">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">cottage</span>
+              Estrutura Habitacional &amp; Saneamento
+            </span>
+<div class="space-y-2 text-body-sm text-on-surface-variant">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-error text-[16px] mt-0.5">water_damage</span>
+<span><strong>Abastecimento e Saneamento:</strong> Ausência de saneamento básico completo. Água captada de poço artesiano raso sem cloração rotineira e esgotamento em fossa rústica.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-outline text-[16px] mt-0.5">people</span>
+<span><strong>Composição Familiar:</strong> 4 coabitantes (mãe solo provedora, 3 menores). Sobrecarga de cuidado materno sem apoio de creche integral.</span>
+</div>
+</div>
+</div>
+<!-- Diagnóstico de Assistência Social -->
+<div class="p-space-md rounded-xl bg-[#FEF3C7]/40 flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#D97706] text-[20px]">handshake</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">Parecer Intersetorial Proposto</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Vulnerabilidade social associada a risco nutricional agudo. Imprescindível articular a rede de proteção social (CRAS Vila Esperança) para concessão de benefício eventual de cesta básica nutricional e inclusão no Serviço de Convivência e Fortalecimento de Vínculos (SCFV).
+            </p>
+</div>
+</div>
+<!-- Mini Footer do Card -->
+<div class="pt-space-md mt-space-md flex items-center justify-between text-outline text-label-sm">
+<span>CRAS de Referência: Vila Esperança (Zona Leste)</span>
+<a class="text-secondary hover:underline font-label-sm font-semibold flex items-center gap-0.5" href="#">
+            Ficha CadÚnico
+            <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Recomendações e Condutas Clínicas Sugeridas (Diretrizes MS/SISVAN) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg lg:p-space-xl shadow-sm flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">medical_services</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Recomendações e Condutas Clínicas Imediatas</h3>
+<span class="font-body-sm text-body-sm text-outline">Encaminhamentos sugeridos registrados por profissionais autorizados (Simulação metodológica de apoio à decisão)</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-3 py-1 rounded-full font-semibold self-start sm:self-auto">
+          3 Ações Prioritárias Geradas
+        </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Conduta 1 -->
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative">
+<span class="absolute -top-3 left-4 bg-error text-on-error font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wider">
+            Prioridade 1
+          </span>
+<div>
+<div class="flex items-center gap-space-sm mb-3 text-error">
+<span class="material-symbols-outlined text-[24px]">calendar_clock</span>
+<span class="font-label-lg text-label-lg font-bold">Consulta Médica Urgente</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold mb-2">
+              Agendamento na UBS em até 48 horas úteis
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Avaliação pelo pediatra ou clínico da equipe de Saúde da Família para investigação de causas secundárias, infecções subclínicas e verificação de edemas periféricos.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-error font-medium">Prazo: até 20/02/2026</span>
+<button class="p-1 text-primary hover:bg-surface-container rounded" title="Confirmar agendamento">
+<span class="material-symbols-outlined text-[20px]">event_available</span>
+</button>
+</div>
+</div>
+<!-- Conduta 2 -->
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative">
+<span class="absolute -top-3 left-4 bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wider">
+            Prioridade 2
+          </span>
+<div>
+<div class="flex items-center gap-space-sm mb-3 text-primary">
+<span class="material-symbols-outlined text-[24px]">medication_liquid</span>
+<span class="font-label-lg text-label-lg font-bold">Suplementação e Peso</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold mb-2">
+              Prescrição de Fórmula e Monitoramento Semanal
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Introdução de suplementação com micronutrientes (ferro elementar e sulfato de zinco), alimento hipercalórico e pesagem na balança pediátrica com frequência semanal.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Meta: +250g / semana</span>
+<button class="p-1 text-primary hover:bg-surface-container rounded" title="Protocolar receita">
+<span class="material-symbols-outlined text-[20px]">prescriptions</span>
+</button>
+</div>
+</div>
+<!-- Conduta 3 -->
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative">
+<span class="absolute -top-3 left-4 bg-secondary text-on-secondary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wider">
+            Prioridade 3
+          </span>
+<div>
+<div class="flex items-center gap-space-sm mb-3 text-secondary">
+<span class="material-symbols-outlined text-[24px]">forward_to_inbox</span>
+<span class="font-label-lg text-label-lg font-bold">Articulação com CRAS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold mb-2">
+              Notificação &amp; Encaminhamento Formal
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Disparo do relatório unificado à equipe do CRAS Vila Esperança para visita domiciliar socioassistencial e provisão imediata de segurança alimentar emergencial.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Envio eletrônico direto</span>
+<button class="p-1 text-primary hover:bg-surface-container rounded" title="Ver ofício gerado">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Assinatura e Dados Legais do Laudo -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-headline-sm">LS</div><div class="flex flex-col"><span class="font-label-md text-label-md font-bold text-on-surface">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline">Laudo Demonstrativo para Validação de Usabilidade • Sem validade jurídica</span></div></div><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-outline text-[20px]">info</span><span class="font-label-sm text-label-sm text-outline font-semibold">Laudo Demonstrativo para Validação de Usabilidade • Sem validade jurídica</span></div></div>
+</div>
+<!-- Barra Inferior de Ações Operacionais -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md lg:p-space-lg shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<!-- Navegação Secundária -->
+<div class="flex items-center gap-space-sm w-full md:w-auto">
+<a class="px-space-md py-2.5 rounded-lg bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-colors w-full sm:w-auto" href="#">
+<span class="material-symbols-outlined text-[18px]">home</span>
+          Voltar ao Dashboard
+        </a>
+<a class="px-space-md py-2.5 rounded-lg bg-surface-container text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 transition-colors w-full sm:w-auto" href="#">
+<span class="material-symbols-outlined text-[18px]">history</span>
+          Visualizar Histórico Completo
+        </a>
+</div>
+<!-- Ações Primárias -->
+<div class="flex items-center gap-space-sm w-full md:w-auto justify-end">
+<button class="px-space-md py-2.5 rounded-lg bg-secondary-container text-on-secondary-container hover:brightness-95 font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all w-full sm:w-auto" onclick="window.print()">
+<span class="material-symbols-outlined text-[20px]">print</span>
+          Imprimir Laudo / Boletim
+        </button>
+<button class="px-space-lg py-2.5 rounded-lg bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all shadow-md hover:shadow-lg w-full sm:w-auto" onclick="alert('Conduta clínica registrada com sucesso! Encaminhamentos enviados ao prontuário e CRAS.')">
+<span class="material-symbols-outlined text-[20px]">clinical_notes</span>
+          Registrar Acompanhamento / Conduta
+        </button>
+</div>
+</div>
+</div>
+</div></main></div>
+
+</body></html>

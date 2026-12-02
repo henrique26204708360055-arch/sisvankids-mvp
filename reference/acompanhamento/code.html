@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"inverse-surface":"#263143","secondary-container":"#6df5e1","outline-variant":"#bdc9c6","error-container":"#ffdad6","inverse-primary":"#80d5cb","background":"#f9f9ff","surface-variant":"#d8e3fb","on-surface-variant":"#3e4947","surface-dim":"#cfdaf2","tertiary-fixed":"#bdece2","surface-container":"#e7eeff","secondary":"#006b5f","surface-container-highest":"#d8e3fb","on-error":"#ffffff","tertiary-fixed-dim":"#a2d0c6","primary-fixed":"#9cf2e8","primary-fixed-dim":"#80d5cb","on-secondary":"#ffffff","on-primary-container":"#a3faef","on-primary":"#ffffff","primary-container":"#0f766e","secondary-fixed-dim":"#4fdbc8","surface-container-high":"#dee8ff","surface":"#f9f9ff","outline":"#6e7977","on-error-container":"#93000a","on-tertiary-container":"#c5f3ea","surface-container-low":"#f0f3ff","on-tertiary-fixed-variant":"#224e47","surface-container-lowest":"#ffffff","on-tertiary-fixed":"#00201c","on-surface":"#111c2d","on-secondary-container":"#006f64","surface-tint":"#006a63","tertiary-container":"#467169","inverse-on-surface":"#ecf1ff","on-primary-fixed":"#00201d","on-secondary-fixed":"#00201c","on-tertiary":"#ffffff","surface-bright":"#f9f9ff","primary":"#005c55","on-secondary-fixed-variant":"#005048","tertiary":"#2d5951","secondary-fixed":"#71f8e4","on-background":"#111c2d","on-primary-fixed-variant":"#00504a","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","space-xs":"0.25rem","margin":"2rem","gutter-sm":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-2xl":"3rem","margin-mobile":"1rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"headline-sm":["Inter"],"body-sm":["Inter"],"headline-xl":["Inter"],"headline-lg-mobile":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"label-sm":["Inter"],"metric-display":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"headline-sm":["16px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl":["36px",{"lineHeight":"44px","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"600"}],"metric-display":["32px",{"lineHeight":"38px","fontWeight":"700"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant/30 z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm border-b border-outline-variant/20"><img alt="SISVANKids Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAMOloefOuuI2i4aq0ohqM9SHoisAbfzrLD2Ot5zf0duE6OoBO6gEGXXQStPf2QGFT4lzBq9Q7ipsFTYKZ4qWH4B2Ar-eQntdK721PsrIbWmJ50RggVD1kw3PaBpU0NRTMZfNHt4zIH0fRCTgZNqhJRBA2cJi83nXa_ZieI8bZeCd_8mbTDGasoRIrnHxTbFHpuJXHCAwHlXcgRWNvZAvJsbQ87OrT1waMvdjysdQLl9g"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">SISVANKids</span><span class="font-label-sm text-label-sm text-outline">Triagem &amp; Vulnerabilidade</span></div></div><div class="px-space-md py-space-sm"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider px-space-xs">Menu Principal</span></div><nav class="flex flex-col gap-1 px-space-sm" data-active-classes="bg-secondary-container text-on-secondary-container font-label-lg font-bold rounded-lg shadow-sm"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="dashboard" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-lg text-label-lg">Dashboard</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="criancas" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">child_care</span><span class="font-label-lg text-label-lg">Crianças</span></div><span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-space-xs py-0.5 rounded-full">324</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="triagens" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">vital_signs</span><span class="font-label-lg text-label-lg">Triagens</span></div><span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-space-xs py-0.5 rounded-full font-semibold">12 pend.</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="acompanhamentos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">monitoring</span><span class="font-label-lg text-label-lg">Acompanhamentos</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="relatorios" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">bar_chart</span><span class="font-label-lg text-label-lg">Relatórios &amp; Análises</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="perfil" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">person</span><span class="font-label-lg text-label-lg">Meu Perfil</span></div></a></nav></div><div class="p-space-sm border-t border-outline-variant/20 bg-surface-container-lowest"><div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low mb-space-xs"><div class="flex items-center gap-space-sm overflow-hidden"><div class="relative flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4qPsD73Z3WttlhDImCC1SvwXIcaOmBao4fhjTs0JsiYDOlDMrz5NVAACTYz2f7JYZm9bJdvL8GW1Lo9WqHnskZArpFvJkE6HaOQDhRW49f0lcHKFP4_v3DPbCsmB4ZaP8xPfDwzUxGHBAP-ry0dsi3ENdi1ndvxxYRhekFaipwzUxbIQekMXzl0PWbQ93S1LtHa8lpbu3kXdHXqReMHWXG7NOYk_NucJLbmhHwD"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-primary rounded-full border-2 border-surface-container-lowest"></span></div><div class="flex flex-col truncate"><span class="font-label-md text-label-md text-on-surface truncate">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline truncate">UBS Vila Esperança</span></div></div><div class="flex items-center gap-1"><button class="p-1 text-on-surface-variant hover:text-primary rounded transition-colors" title="Configurações" type="button"><span class="material-symbols-outlined text-[18px]">settings</span></button><button class="p-1 text-on-surface-variant hover:text-error rounded transition-colors" title="Sair" type="button"><span class="material-symbols-outlined text-[18px]">logout</span></button></div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant/30 z-40 px-space-gutter flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-space-lg flex-1 max-w-xl"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-10 pl-9 pr-12 rounded-lg bg-surface-container-low border border-outline-variant/40 font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Buscar criança por nome, CPF ou ID... ⌘K" type="text"/><kbd class="absolute right-3 top-1/2 -translate-y-1/2 px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/40">⌘K</kbd></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-low border border-outline-variant/30 text-on-surface"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-outline leading-none">Unidade Ativa</span><span class="font-label-md text-label-md font-semibold text-on-surface leading-tight">UBS Vila Esperança</span></div><span class="material-symbols-outlined text-outline text-[16px] ml-1">expand_more</span></div><div class="h-6 w-[1px] bg-outline-variant/30 hidden md:block"></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4qPsD73Z3WttlhDImCC1SvwXIcaOmBao4fhjTs0JsiYDOlDMrz5NVAACTYz2f7JYZm9bJdvL8GW1Lo9WqHnskZArpFvJkE6HaOQDhRW49f0lcHKFP4_v3DPbCsmB4ZaP8xPfDwzUxGHBAP-ry0dsi3ENdi1ndvxxYRhekFaipwzUxbIQekMXzl0PWbQ93S1LtHa8lpbu3kXdHXqReMHWXG7NOYk_NucJLbmhHwD"/><span class="absolute bottom-0 right-0 w-2 h-2 bg-primary rounded-full border border-surface-container-lowest"></span></div><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md font-semibold text-on-surface">Dra. Luana Silva</span><span class="font-label-sm text-label-sm text-outline">Pediatra / Nutricionista</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const sidebarLinks = document.querySelectorAll("aside nav a");
+      sidebarLinks.forEach(link => {
+        if (link.getAttribute("data-path") === "acompanhamentos") {
+          link.className = "flex items-center justify-between px-space-md py-space-sm rounded-lg bg-secondary-container text-on-secondary-container font-label-lg font-bold shadow-sm transition-all";
+          const icon = link.querySelector(".material-symbols-outlined");
+          if (icon) icon.style.fontVariationSettings = "'FILL' 1";
+        } else {
+          link.className = "flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all";
+          const icon = link.querySelector(".material-symbols-outlined");
+          if (icon) icon.style.fontVariationSettings = "'FILL' 0";
+        }
+      });
+    });
+  </script>
+<div class="p-space-gutter lg:p-space-xl flex flex-col gap-space-xl max-w-[1440px] mx-auto">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">clinical_notes</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Vigilância Nutricional &amp; Assistencial</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Acompanhamento Contínuo &amp; Intervenções</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-0.5">
+          Monitoramento contínuo de crianças em situação de risco, registro de evoluções clínicas, visitas domiciliares e busca ativa.
+        </p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label-lg text-label-lg shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+<span>Filtros Avançados</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-lg py-2.5 rounded-lg bg-primary-container text-on-primary hover:opacity-95 font-label-lg text-label-lg shadow-md transition-all active:scale-[0.98]" id="btnNovoAcompanhamento" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>+ Novo Registro de Acompanhamento</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Total em Monitoramento</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-metric-display text-metric-display text-on-surface">142</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> +8 este mês
+              </span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">diversity_1</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs">
+<div class="w-full bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 74%"></div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-1.5">74% com evolução clínica favorável</span>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-error uppercase tracking-wider font-semibold">Vigilância Estrita</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-metric-display text-metric-display text-error">28</span>
+<span class="font-label-sm text-label-sm text-error font-medium">Alto Risco</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">warning</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs">
+<div class="w-full bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-error h-full rounded-full" style="width: 48%"></div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-1.5">48% com desnutrição moderada/grave</span>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Visitas Domiciliares</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-metric-display text-metric-display text-on-surface">18</span>
+<span class="font-label-sm text-label-sm text-outline">pendentes</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">home_health</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm">Agendadas para esta semana</span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">ACS Microárea 2 &amp; 4</span>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-error uppercase tracking-wider font-semibold">Prazo Vencido</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-metric-display text-metric-display text-on-surface">6</span>
+<span class="font-label-sm text-label-sm text-error font-semibold flex items-center">
+<span class="material-symbols-outlined text-[14px]">error</span> Ação Imediata
+              </span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-error-container/60 text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">notification_important</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Busca ativa necessária</span>
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold" type="button">Ver casos</button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm bg-surface-container-lowest p-2 rounded-xl shadow-sm">
+<div class="flex items-center gap-1 overflow-x-auto" id="filterTabs">
+<button class="tab-btn px-space-md py-2 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg whitespace-nowrap transition-colors flex items-center gap-1.5 font-bold" data-tab="alto-risco" type="button">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+              Casos Prioritários (Alto Risco)
+            </button>
+<button class="tab-btn px-space-md py-2 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-lg text-label-lg whitespace-nowrap transition-colors flex items-center gap-1.5" data-tab="reavaliacoes" type="button">
+              Reavaliações do Mês
+              <span class="bg-surface-container-high px-1.5 py-0.5 rounded-full text-[10px] text-on-surface-variant">14</span>
+</button>
+<button class="tab-btn px-space-md py-2 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-lg text-label-lg whitespace-nowrap transition-colors flex items-center gap-1.5" data-tab="visitas" type="button">
+              Visitas Agendadas
+              <span class="bg-surface-container-high px-1.5 py-0.5 rounded-full text-[10px] text-on-surface-variant">18</span>
+</button>
+</div>
+<div class="flex items-center gap-1 pr-2">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="Ordenar por gravidade" type="button">
+<span class="material-symbols-outlined text-[18px]">sort</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="Exportar lista" type="button">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-space-md" id="cardsList">
+<div class="patient-card relative rounded-xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-all cursor-pointer group" data-child-id="CR-2024-0891" data-child-name="Enzo Gabriel Ribeiro dos Santos">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-error rounded-l-xl"></div>
+<div class="flex flex-col sm:flex-row sm:items-start justify-between gap-space-sm pl-2">
+<div class="flex items-start gap-space-sm">
+<img class="w-12 h-12 rounded-xl object-cover shrink-0" data-alt="Close-up portrait of a small 14-month-old toddler boy looking curiously at the camera, wearing a soft pastel blue t-shirt in a brightly lit pediatric clinic room, soft natural light, warm empathetic atmosphere, high resolution professional clinical photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB07qy6ywJg5XJ328FUhul3InUXqUyRGmS6z704Sd7PIJvXFTPk47WOo0QFfKxqmOZrRM6siWHNiGZfiPi7KuFK5GULLR7O2UzmfxnPlADYPLH5Z_Quw27zaRc5GpVy1x7PcX3b6hJV2xBk-d34gCvZIJvCgFbPy-Cpe4r7Bw_rjKkZ59T9DLEWna7FV9x4ZdYz6Xgx2w5_7MiJto5cnzWRSyIEUSCwXMFQ4opwtf8P"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Enzo Gabriel Ribeiro dos Santos</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Alto Risco Nutricional
+                    </span>
+</div>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">1 ano e 2 meses (14m) • UBS Vila Esperança • Microárea 03 (ACS Mariana)</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm self-start whitespace-nowrap">
+                Em acompanhamento domiciliar
+              </span>
+</div>
+<div class="mt-space-md pl-2 pt-2 bg-surface-container-low/60 p-space-sm rounded-lg flex flex-col gap-2">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-error text-[18px]">diagnosis</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Diagnóstico / Motivo:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Déficit ponderal acentuado (-3 Z-score) + Desmame precoce abrupto</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">trending_up</span> Evolução ponderal: <strong>+350g nas últimas 3 semanas</strong>
+</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Meta: 8.800 kg (Atual: 7.950 kg)</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-secondary h-full rounded-full transition-all" style="width: 42%"></div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pl-2 flex flex-wrap items-center justify-between gap-space-sm text-body-sm font-body-sm">
+<div class="flex items-center gap-space-md text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">history_toggle_off</span>
+<span>Última ação: <strong>03/05/2024</strong> (Visita ACS)</span>
+</div>
+<div class="flex items-center gap-1 text-error font-medium">
+<span class="material-symbols-outlined text-[16px]">event_repeat</span>
+<span>Reavaliação: <strong>17/05/2024 (Atrasada 3 dias)</strong></span>
+</div>
+</div>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container text-primary hover:bg-primary-container hover:text-on-primary font-label-md text-label-md font-semibold transition-all flex items-center gap-1" onclick="selectChildForIntervention('CR-2024-0891', 'Enzo Gabriel Ribeiro dos Santos', 'Visita Domiciliar ACS')" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+                Registrar Evolução
+              </button>
+</div>
+</div>
+<div class="patient-card relative rounded-xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-all cursor-pointer group" data-child-id="CR-2024-1044" data-child-name="Maria Clara de Sousa">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-tertiary-container rounded-l-xl"></div>
+<div class="flex flex-col sm:flex-row sm:items-start justify-between gap-space-sm pl-2">
+<div class="flex items-start gap-space-sm">
+<img class="w-12 h-12 rounded-xl object-cover shrink-0" data-alt="Portrait of an 8-month-old baby girl smiling gently with bright curious dark eyes, held securely in her mother's supportive arms, clean bright soft daylight, clinical outpatient setting, calm and secure healthcare environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFWj71_vN4ewWMBoj5qRroVQRASBVVHUTGvzvai7dPzc23V5PqOynBEGCi6sZz8v-q0KgX_N47ZQc63agaORQgAKpxNhbVCdhcWnXnAE9zzA-EddQFj8aTZPr-Oio3Nxf-vsaK8Hw3f04jTSuBlRyi4uf14CrHFyyeNqmFV7bx_c8OtXT91V1dHqjhaBxrCQYje-CEOEzPxkSxcdtGjCk3knlAl84IoubhzQNZd6Vg"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Maria Clara de Sousa</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Vulnerabilidade Social Moderada
+                    </span>
+</div>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">8 meses • UBS Vila Esperança • Microárea 01 (ACS Carlos)</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm self-start whitespace-nowrap">
+                Encaminhado ao CRAS
+              </span>
+</div>
+<div class="mt-space-md pl-2 pt-2 bg-surface-container-low/60 p-space-sm rounded-lg flex flex-col gap-2">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">volunteer_activism</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Diagnóstico / Motivo:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Insegurança alimentar familiar grave + Atraso na introdução alimentar</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">check_circle</span> Adesão à fórmula suplementar: <strong>Aceitação moderada</strong>
+</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Ganho: +180g / 15 dias</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all" style="width: 65%"></div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pl-2 flex flex-wrap items-center justify-between gap-space-sm text-body-sm font-body-sm">
+<div class="flex items-center gap-space-md text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">history_toggle_off</span>
+<span>Última ação: <strong>12/05/2024</strong> (Entrega Cesta Especial)</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface font-medium">
+<span class="material-symbols-outlined text-[16px] text-outline">event</span>
+<span>Reavaliação: <strong>26/05/2024 (em 6 dias)</strong></span>
+</div>
+</div>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container text-primary hover:bg-primary-container hover:text-on-primary font-label-md text-label-md font-semibold transition-all flex items-center gap-1" onclick="selectChildForIntervention('CR-2024-1044', 'Maria Clara de Sousa', 'Ação Intersetorial CRAS')" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+                Registrar Evolução
+              </button>
+</div>
+</div>
+<div class="patient-card relative rounded-xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-all cursor-pointer group" data-child-id="CR-2024-0312" data-child-name="Noah Albuquerque Ferreira">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-error rounded-l-xl"></div>
+<div class="flex flex-col sm:flex-row sm:items-start justify-between gap-space-sm pl-2">
+<div class="flex items-start gap-space-sm">
+<img class="w-12 h-12 rounded-xl object-cover shrink-0" data-alt="Portrait of a 2-year-old curly-haired boy sitting in an examination chair, looking with calm attentive eyes, wearing a simple white polo shirt, clean medical consultation background with soft teal accents, professional documentary style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3bR9H95UF6RL4SoTVIXDD-Rza3dWgQcO8j9ZeqfrvCggZsfgb28l0iRIM9MQDmmcllRaZ3oq2dIgx2P8C4PRL1KQAeLBN1O8mjYAOB9DMLR6PuCU_BCTMYjZXZmaui2cc7p8R1sJdZucpT-EFtCcqkCrd4N-4nMRMesL7ILnrR9PFr8aAdssIj1KqY6KWogCXVOBtnFepnoRYZzEJgHfHTvOPumNYH6FkuaJqF_ki"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Noah Albuquerque Ferreira</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Anemia Ferropriva Grave
+                    </span>
+</div>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">2 anos e 4 meses • UBS Vila Esperança • Microárea 02 (ACS Bianca)</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm self-start whitespace-nowrap">
+                Aguardando consulta nutricional
+              </span>
+</div>
+<div class="mt-space-md pl-2 pt-2 bg-surface-container-low/60 p-space-sm rounded-lg flex flex-col gap-2">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">medication</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Diagnóstico / Motivo:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hemoglobina 8.1 g/dL + Palidez cutâneo-mucosa acentuada</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-error">priority_high</span> Suplementação de Sulfato Ferroso iniciada há 10 dias
+                  </span>
+<span class="font-label-sm text-label-sm text-outline font-semibold">Exame de controle agendado</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-primary-container h-full rounded-full transition-all" style="width: 25%"></div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pl-2 flex flex-wrap items-center justify-between gap-space-sm text-body-sm font-body-sm">
+<div class="flex items-center gap-space-md text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">history_toggle_off</span>
+<span>Última ação: <strong>10/05/2024</strong> (Consulta Médica)</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface font-medium">
+<span class="material-symbols-outlined text-[16px] text-outline">event</span>
+<span>Reavaliação: <strong>24/05/2024 (em 4 dias)</strong></span>
+</div>
+</div>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container text-primary hover:bg-primary-container hover:text-on-primary font-label-md text-label-md font-semibold transition-all flex items-center gap-1" onclick="selectChildForIntervention('CR-2024-0312', 'Noah Albuquerque Ferreira', 'Atendimento Nutricional')" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+                Registrar Evolução
+              </button>
+</div>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mostrando 3 de 28 casos prioritários</span>
+<div class="flex items-center gap-2">
+<button class="p-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<span class="font-label-md text-label-md text-on-surface px-2">1 de 10</span>
+<button class="p-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 sticky top-20">
+<div class="rounded-2xl bg-surface-container-lowest p-space-lg shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Registro de Intervenção</span>
+<span class="font-label-sm text-label-sm text-outline">Entrada clínica rápida</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">Formulário Ativo</span>
+</div>
+<form class="flex flex-col gap-space-md" id="formAcompanhamento" onsubmit="event.preventDefault(); handleSubmit();">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>Criança Selecionada</span>
+<span class="text-primary text-[12px] font-normal cursor-pointer hover:underline" onclick="clearSelectedChild()">Trocar Criança</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">child_care</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface font-medium focus:outline-none focus:ring-2 focus:ring-primary/20" id="inputChildName" readonly="" type="text" value="Enzo Gabriel Ribeiro dos Santos"/>
+</div>
+<span class="font-body-sm text-body-sm text-outline">ID: <span id="spanChildId">CR-2024-0891</span> • 14 meses • Microárea 03</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Data da Ação</label>
+<div class="relative">
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20" type="date" value="2024-05-20"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Tipo de Ação</label>
+<select class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20" id="selectTipoAcao">
+<option value="Consulta UBS">Consulta Clínica UBS</option>
+<option selected="" value="Visita Domiciliar ACS">Visita Domiciliar ACS</option>
+<option value="Atendimento Nutricional">Atendimento Nutricional</option>
+<option value="Ação Intersetorial CRAS">Ação Intersetorial CRAS</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">
+                Conduta Clínica &amp; Evolução Percebida
+              </label>
+<textarea class="w-full p-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/20 resize-none" id="textConduta" placeholder="Descreva os achados no domicílio/consulta, ingestão alimentar, aceitação do suplemento, pesagem e orientações passadas ao cuidador..." rows="3"></textarea>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Encaminhamentos / Intervenções Realizadas</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Suplemento Ferro/Vit A</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Visita Domiciliar ACS</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Consulta com Nutricionista</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary/20" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Cesta / Apoio CRAS</span>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Próxima Reavaliação</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20" type="date" value="2024-06-03"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Status do Caso</label>
+<select class="w-full h-10 px-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/20 font-medium">
+<option selected="" value="quinzenal">Em monitoramento quinzenal</option>
+<option value="estabilizado">Quadro estabilizado</option>
+<option value="alta">Alta da vigilância estrita</option>
+</select>
+</div>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<button class="w-full h-11 rounded-lg bg-primary-container text-on-primary hover:opacity-95 font-label-lg text-label-lg font-bold shadow-md transition-all flex items-center justify-center gap-2 active:scale-[0.99]" id="btnSalvarRegistro" type="submit">
+<span class="material-symbols-outlined text-[20px]">save</span>
+                Salvar Acompanhamento
+              </button>
+<div class="hidden p-space-sm bg-secondary-container text-on-secondary-container rounded-lg text-center font-label-md text-label-md animate-fade-in flex items-center justify-center gap-1.5" id="toastSuccess">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+                Acompanhamento salvo e agendamento atualizado com sucesso!
+              </div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<script>
+    function selectChildForIntervention(id, name, actionType) {
+      document.getElementById('inputChildName').value = name;
+      document.getElementById('spanChildId').innerText = id;
+      if (actionType) {
+        document.getElementById('selectTipoAcao').value = actionType;
+      }
+      document.getElementById('textConduta').focus();
+      
+      const cards = document.querySelectorAll('.patient-card');
+      cards.forEach(c => {
+        if(c.dataset.childId === id) {
+          c.classList.add('ring-2', 'ring-primary');
+        } else {
+          c.classList.remove('ring-2', 'ring-primary');
+        }
+      });
+    }
+
+    function clearSelectedChild() {
+      document.getElementById('inputChildName').value = 'Selecione na lista ao lado...';
+      document.getElementById('spanChildId').innerText = '---';
+      document.getElementById('inputChildName').focus();
+    }
+
+    function handleSubmit() {
+      const btn = document.getElementById('btnSalvarRegistro');
+      const toast = document.getElementById('toastSuccess');
+      btn.disabled = true;
+      btn.innerHTML = `<span class="material-symbols-outlined animate-spin text-[20px]">sync</span> Gravando no prontuário...`;
+
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.innerHTML = `<span class="material-symbols-outlined text-[20px]">save</span> Salvar Acompanhamento`;
+        toast.classList.remove('hidden');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 4000);
+      }, 700);
+    }
+
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => {
+          b.className = "tab-btn px-space-md py-2 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-lg text-label-lg whitespace-nowrap transition-colors flex items-center gap-1.5";
+        });
+        btn.className = "tab-btn px-space-md py-2 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg whitespace-nowrap transition-colors flex items-center gap-1.5 font-bold";
+      });
+    });
+
+    document.getElementById('btnNovoAcompanhamento').addEventListener('click', () => {
+      document.getElementById('inputChildName').focus();
+    });
+  </script>
+</div></main></div></body></html>
