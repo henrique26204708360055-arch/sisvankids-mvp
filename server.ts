@@ -26,11 +26,29 @@ async function startServer() {
     });
   } else {
     const { createServer: createViteServer } = await import('vite');
+    const disableClientHmrSocket = {
+      name: 'disable-client-hmr-socket',
+      enforce: 'post' as const,
+      transform(code: string, id: string) {
+        if (id.includes('vite/dist/client/client.mjs')) {
+          return {
+            code: code.replace(
+              'transport.connect(createHMRHandler(handleMessage));',
+              '/* HMR WebSocket disabled in preview proxy */',
+            ),
+            map: null,
+          };
+        }
+        return null;
+      },
+    };
     const vite = await createViteServer({
       server: {
         middlewareMode: true,
         hmr: false,
+        ws: false,
       },
+      plugins: [disableClientHmrSocket],
       appType: 'spa',
     });
     app.use(vite.middlewares);

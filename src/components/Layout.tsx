@@ -1,6 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import type { AuthUser, Navigate, Route, Store } from '../types/index.ts';
-import { Avatar, Icon } from './ui.tsx';
+import { ageLabel, filterChildren, riskOf } from '../services/store.ts';
+import { Avatar, Badge, Icon } from './ui.tsx';
 
 const nav: { page: Route; label: string; icon: string; match: Route[] }[] = [
   { page: 'dashboard', label: 'Dashboard', icon: 'grid_view', match: ['dashboard'] },
@@ -44,6 +45,7 @@ export function Logo() {
 export function Layout({
   page,
   go,
+  onGlobalSearch,
   store,
   user,
   onLogout,
@@ -51,12 +53,24 @@ export function Layout({
 }: {
   page: Route;
   go: Navigate;
+  onGlobalSearch: (query: string) => void;
   store: Store;
   user: AuthUser;
   onLogout: () => void;
   children: React.ReactNode;
 }) {
   const [open, setOpen] = useState(false);
+  const [search, setSearch] = useState('');
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [activeIdx, setActiveIdx] = useState(-1);
+  const searchWrapRef = useRef<HTMLDivElement>(null);
+
+  const trimmedQuery = search.trim();
+  const matches = useMemo(
+    () => (trimmedQuery ? filterChildren(store.children, trimmedQuery) : []),
+    [store.children, trimmedQuery],
+  );
+  const suggestions = matches.slice(0, 6);
 
   useEffect(() => {
     if (!open) return;
@@ -67,9 +81,66 @@ export function Layout({
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
+  useEffect(() => {
+    const onPointerDown = (e: PointerEvent) => {
+      if (searchWrapRef.current && !searchWrapRef.current.contains(e.target as Node)) {
+        setSearchOpen(false);
+        setActiveIdx(-1);
+      }
+    };
+    window.addEventListener('pointerdown', onPointerDown);
+    return () => window.removeEventListener('pointerdown', onPointerDown);
+  }, []);
+
   function navigate(p: Route) {
     setOpen(false);
+    setSearchOpen(false);
     go(p);
+  }
+
+  function selectChild(childId: string) {
+    setSearch('');
+    setSearchOpen(false);
+    setActiveIdx(-1);
+    setOpen(false);
+    go('perfil-crianca', childId);
+  }
+
+  function submitSearch() {
+    setSearchOpen(false);
+    setActiveIdx(-1);
+    setOpen(false);
+    onGlobalSearch(trimmedQuery);
+  }
+
+  function handleSearchKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
+    if (e.key === 'Escape') {
+      setSearchOpen(false);
+      setActiveIdx(-1);
+      return;
+    }
+    if (e.key === 'ArrowDown') {
+      if (!trimmedQuery || !suggestions.length) return;
+      e.preventDefault();
+      setSearchOpen(true);
+      setActiveIdx((prev) => (prev + 1) % suggestions.length);
+      return;
+    }
+    if (e.key === 'ArrowUp') {
+      if (!trimmedQuery || !suggestions.length) return;
+      e.preventDefault();
+      setSearchOpen(true);
+      setActiveIdx((prev) => (prev <= 0 ? suggestions.length - 1 : prev - 1));
+      return;
+    }
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (searchOpen && activeIdx >= 0 && suggestions[activeIdx]) {
+        selectChild(suggestions[activeIdx].id);
+      } else {
+        submitSearch();
+      }
+    }
   }
 
   return (
@@ -134,9 +205,89 @@ export function Layout({
           >
             <Icon name="menu" />
           </button>
-          <button type="button" className="top-search" onClick={() => go('criancas')}>
-            <Icon name="search" /> Buscar crianças e registros
-          </button>
+          <div className="top-search-wrap" ref={searchWrapRef}>
+            <div className="top-search" role="search">
+              <Icon name="search" />
+              <input
+                type="search"
+                role="combobox"
+                aria-label="Buscar crianças e registros"
+                aria-expanded={Boolean(searchOpen && trimmedQuery)}
+                aria-controls="global-search-results"
+                aria-autocomplete="list"
+                placeholder="Buscar crianças e registros"
+                value={search}
+                onFocus={() => setSearchOpen(true)}
+                onChange={(e) => {
+                  setSearch(e.target.value);
+                  setSearchOpen(true);
+                  setActiveIdx(-1);
+                }}
+                onKeyDown={handleSearchKeyDown}
+              />
+              {search && (
+                <button
+                  type="button"
+                  className="top-search-clear"
+                  aria-label="Limpar pesquisa"
+                  onClick={() => {
+                    setSearch('');
+                    setActiveIdx(-1);
+                  }}
+                >
+                  <Icon name="close" />
+                </button>
+              )}
+            </div>
+            {searchOpen && trimmedQuery && (
+              <div
+                id="global-search-results"
+                className="top-search-menu"
+                role="listbox"
+                aria-label="Resultados da pesquisa"
+              >
+                {suggestions.length > 0 ? (
+                  <>
+                    {suggestions.map((c, index) => (
+                      <button
+                        type="button"
+                        key={c.id}
+                        role="option"
+                        aria-selected={index === activeIdx}
+                        className={`top-search-item ${index === activeIdx ? 'active' : ''}`}
+                        onClick={() => selectChild(c.id)}
+                      >
+                        <Avatar name={c.name} />
+                        <span className="top-search-meta">
+                          <strong>{c.name}</strong>
+                          <small>
+                            {c.id} · {ageLabel(c)}
+                            {c.guardian ? ` · Resp.: ${c.guardian}` : ''}
+                          </small>
+                        </span>
+                        <Badge risk={riskOf(store, c.id)} />
+                      </button>
+                    ))}
+                    <button
+                      type="button"
+                      className="top-search-footer"
+                      onClick={submitSearch}
+                    >
+                      <span>
+                        Ver {matches.length}{' '}
+                        {matches.length === 1 ? 'resultado' : 'resultados'} na listagem
+                      </span>
+                      <Icon name="arrow_forward" />
+                    </button>
+                  </>
+                ) : (
+                  <div className="top-search-empty" role="status">
+                    Nenhuma criança encontrada para "{trimmedQuery}".
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
           <div className="top-right">
             <div className="unit">
               <Icon name="location_on" />

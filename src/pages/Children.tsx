@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import type { Child, Navigate, Store } from '../types/index.ts';
 import {
   PageTitle,
@@ -19,22 +19,37 @@ import {
   riskOf,
   latest,
   dateLabel,
-  normalize,
+  filterChildren,
   todayISO,
 } from '../services/store.ts';
 import { validateChildPayload } from '../services/validation.ts';
 
-export function Children({ store: s, go }: { store: Store; go: Navigate }) {
-  const [q, setQ] = useState('');
+export function Children({
+  store: s,
+  go,
+  initialSearch,
+}: {
+  store: Store;
+  go: Navigate;
+  initialSearch?: { query: string; nonce: number };
+}) {
+  const [q, setQ] = useState(initialSearch?.query ?? '');
   const [risk, setRisk] = useState('Todos');
   const [range, setRange] = useState('Todos');
   const [page, setPage] = useState(1);
   const per = 8;
   const hasFilter = Boolean(q || risk !== 'Todos' || range !== 'Todos');
 
-  const rows = s.children.filter(
+  useEffect(() => {
+    if (!initialSearch) return;
+    setQ(initialSearch.query);
+    setRisk('Todos');
+    setRange('Todos');
+    setPage(1);
+  }, [initialSearch?.nonce]);
+
+  const rows = filterChildren(s.children, q).filter(
     (c) =>
-      normalize(`${c.name} ${c.id} ${c.guardian}`).includes(normalize(q)) &&
       (risk === 'Todos' || riskOf(s, c.id) === risk) &&
       (range === 'Todos' ||
         (range === '0–11 meses'
@@ -126,7 +141,7 @@ export function Children({ store: s, go }: { store: Store; go: Navigate }) {
       </Card>
       <Card className="table-panel">
         <div className="table-scroll">
-          <table>
+          <table className="children-table">
             <thead>
               <tr>
                 <th>Criança &amp; ID</th>

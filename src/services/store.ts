@@ -8,3 +8,5 @@ export const dateLabel=(s:string)=>s?s.split('-').reverse().join('/'):'—';
 export const id=()=>globalThis.crypto?.randomUUID?.()??`demo-${Date.now()}-${Math.random().toString(36).slice(2,8)}`;
 export const countRisk=(s:Store,r:Risk)=>s.children.filter(c=>riskOf(s,c.id)===r).length;
 export const normalize=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+export const filterChildren=(children:Child[],query:string):Child[]=>{const q=normalize(query.trim());if(!q)return children;return children.filter(c=>normalize(`${c.name} ${c.id} ${c.guardian}`).includes(q));};
+

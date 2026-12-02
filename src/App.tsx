@@ -42,6 +42,9 @@ export default function App() {
   const [auth, setAuth] = useState<{ token: string; user: AuthUser } | null>(null);
   const [loadingStore, setLoadingStore] = useState(false);
   const [storeError, setStoreError] = useState('');
+  const [childrenSearch, setChildrenSearch] = useState<{ query: string; nonce: number } | undefined>(
+    undefined,
+  );
 
   useEffect(() => {
     const change = () => {
@@ -62,6 +65,14 @@ export default function App() {
     window.scrollTo(0, 0);
   }, []);
 
+  const handleGlobalSearch = useCallback(
+    (query: string) => {
+      setChildrenSearch({ query, nonce: Date.now() });
+      go('criancas');
+    },
+    [go],
+  );
+
   const loadStore = useCallback(async (token: string) => {
     setLoadingStore(true);
     setStoreError('');
@@ -79,6 +90,7 @@ export default function App() {
 
   function handleEnter(token: string, user: AuthUser) {
     setAuth({ token, user });
+    setChildrenSearch(undefined);
     void loadStore(token);
     go('dashboard');
   }
@@ -88,6 +100,7 @@ export default function App() {
     setAuth(null);
     setStore(emptyStore);
     setStoreError('');
+    setChildrenSearch(undefined);
     if (currentToken) {
       void api.logout(currentToken).catch(() => {});
     }
@@ -162,7 +175,7 @@ export default function App() {
         content = <Dashboard store={store} user={auth.user} go={go} />;
         break;
       case 'criancas':
-        content = <Children store={store} go={go} />;
+        content = <Children store={store} go={go} initialSearch={childrenSearch} />;
         break;
       case 'cadastro':
         content = (
@@ -203,7 +216,14 @@ export default function App() {
   }
 
   return (
-    <Layout page={page} go={go} store={store} user={auth.user} onLogout={handleLogout}>
+    <Layout
+      page={page}
+      go={go}
+      onGlobalSearch={handleGlobalSearch}
+      store={store}
+      user={auth.user}
+      onLogout={handleLogout}
+    >
       <div key={`${page}/${id ?? ''}`}>{content}</div>
     </Layout>
   );

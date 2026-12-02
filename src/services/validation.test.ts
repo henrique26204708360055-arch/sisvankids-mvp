@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { age, ageLabel, latest, normalize, riskOf } from './store.ts';
+import { age, ageLabel, filterChildren, latest, normalize, riskOf } from './store.ts';
 import {
   isValidIsoDate,
   validateChildPayload,
@@ -37,13 +37,19 @@ test('date and age calculations cover 0 to 6 years boundaries accurately', () =>
   assert.equal(label, '2a 6m');
 });
 
-test('latest, riskOf, and normalize work on demo store', () => {
+test('latest, riskOf, normalize, and filterChildren work on demo store', () => {
   const store = structuredClone(initialStore);
   assert.equal(normalize('Ágatha Nogueira'), 'agatha nogueira');
   const latestTriage = latest(store, store.children[0].id);
   assert.ok(latestTriage);
   assert.equal(riskOf(store, store.children[0].id), latestTriage.risk);
   assert.equal(riskOf(store, 'INEXISTENTE'), 'Pendente');
+
+  assert.equal(filterChildren(store.children, '').length, 6);
+  assert.equal(filterChildren(store.children, 'kaua')[0]?.name, 'Kauã Ribeiro Almeida');
+  assert.equal(filterChildren(store.children, 'demo-2')[0]?.id, 'DEMO-2');
+  assert.equal(filterChildren(store.children, 'monica')[0]?.name, 'Larissa Ferreira Farias');
+  assert.equal(filterChildren(store.children, 'inexistente').length, 0);
 });
 
 test('validateChildPayload enforces required fields and 0-6 years age range', () => {
